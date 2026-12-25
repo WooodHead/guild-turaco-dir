@@ -1,0 +1,243 @@
+{
+  "slug": "community-platforms-and-cohorts-pricing-2026",
+  "title": "Community Platforms and Cohort Course Pricing Guide (2026)",
+  "subtitle": "Verified 2026 USD rate cards, flat-tier vs. revenue-share fee models, and worked total-cost tables across $0 to $25,000 monthly GMV for 11 community and cohort tools.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational pricing, fee %, and SPDX reference only. NOT legal counsel, nonprofit tax-exemption status, or payment compliance certification. External payment processor fees, taxes, hosting, email delivery, and custom add-ons are excluded unless explicitly stated in the verified rate card.",
+  "sections": [
+    {
+      "heading": "Executive Summary and Catalog Scope",
+      "paragraphs": [
+        "All figures in this procurement guide reflect verified public USD rate cards checked on 2026-12-25 in the GuildTuraco directory (https://guildturaco.windseed.app). Across 179 cataloged platforms, 33 carry modeled pricing (15 commercial, 2 freemium, and 16 clean-SPDX active open-source repositories totaling 280,665 stars with 0 archived), while 146 remain quote-based.",
+        "This guide compares 11 modeled platforms spanning two GuildTuraco categories: community-platforms (38 platforms total) and cohort-communities (35 platforms total). Nine use flat_tier subscriptions and two (Skool and Podia Mover) use flat_plus_pct pricing that adds a percentage platform fee on monthly GMV."
+      ],
+      "bullets": [
+        "Lowest annual-equivalent entry fee: FluentCommunity ($8.25/mo annual, ~$99-$199/yr WordPress plugin) and LifterLMS Earth Bundle ($16.58/mo annual, $199/yr WordPress LMS).",
+        "Lowest upfront entry for hosted flat_plus_pct communities: Skool Hobby ($9/mo + 10% GMV) and Podia Mover ($42/mo annual + 5% GMV).",
+        "Confirmed 0% platform fee / 0% revenue share hosted tiers: Circle ($89/$199/$419/mo), Podia Shaker and Earthquaker ($84/$150/mo), and Kajabi ($143/$199/$399/mo).",
+        "Highest verified annual commitment in this set: Bettermode Growth ($1,500/mo annual, $18,000/yr) and Uscreen App Pro ($449/mo)."
+      ]
+    },
+    {
+      "heading": "2026 Verified Rate Cards: Community Platforms and Cohort Tools",
+      "paragraphs": [
+        "Annual billing usually lowers monthly software cost compared with month-to-month billing. The table below lists every verified entry rate, billing cadence difference, higher-tier pricing, and fee classification recorded on 2026-12-25.",
+        "Where a vendor rate card does not confirm a 0% platform fee in our verified snapshot, this table marks the platform fee percentage as not specified rather than estimating a rate. Always confirm plan-specific checkout terms and separate card-processing charges directly with the vendor before signing."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Category",
+          "Model",
+          "Entry Rate (Annual / Monthly)",
+          "Verified Tiers and Notes"
+        ],
+        "rows": [
+          [
+            "Circle",
+            "community-platforms",
+            "flat_tier (commercial)",
+            "$89/mo annual, $99/mo monthly",
+            "Professional $89/mo; Business $199/mo; Scale $419/mo (unlimited members, 0% platform fee)"
+          ],
+          [
+            "Skool",
+            "cohort-communities",
+            "flat_plus_pct (commercial)",
+            "$9/mo annual or monthly + 10% GMV",
+            "Hobby $9/mo + 10% fee; Pro $99/mo + 2.9% fee (unlimited members & courses, 2 mo free annual)"
+          ],
+          [
+            "Mighty Networks",
+            "community-platforms",
+            "flat_tier (commercial)",
+            "$79/mo annual, $99/mo monthly",
+            "Starter $79/mo annual; Momentum $209/mo annual; Path to Pro $419/mo annual (fee % not specified in snapshot)"
+          ],
+          [
+            "Bettermode",
+            "community-platforms",
+            "flat_tier (commercial)",
+            "$149/mo annual, $199/mo monthly",
+            "Starter $149/mo annual ($1,788/yr); Growth $1,500/mo annual ($18,000/yr) (fee % not specified in snapshot)"
+          ],
+          [
+            "Heartbeat",
+            "community-platforms",
+            "flat_tier (commercial)",
+            "$40/mo annual, $49/mo monthly",
+            "Starter $40/mo annual ($490/yr, $49 monthly); Growth $124/mo ($1,490/yr, $149 monthly) (fee % not specified in snapshot)"
+          ],
+          [
+            "FluentCommunity",
+            "community-platforms",
+            "flat_tier (commercial)",
+            "$8.25/mo annual, $10/mo monthly",
+            "Self-hosted WordPress plugin licensed yearly from ~$99-$199/yr (hosting excluded; fee % not specified in snapshot)"
+          ],
+          [
+            "Kajabi",
+            "cohort-communities",
+            "flat_tier (commercial)",
+            "$143/mo annual, $179/mo monthly",
+            "Basic $143/mo annual ($179 monthly); Growth $199/$249; Pro $399/$499 (0% revenue share)"
+          ],
+          [
+            "Podia",
+            "cohort-communities",
+            "flat_plus_pct (commercial)",
+            "$42/mo annual, $52/mo monthly + 5% GMV",
+            "Mover $42/mo annual (+5% fee); Shaker $84/mo (0% fee); Earthquaker $150/mo (0% fee)"
+          ],
+          [
+            "Teachable",
+            "cohort-communities",
+            "flat_tier (commercial)",
+            "$29/mo annual, $39/mo monthly",
+            "Starter $29/mo annual ($39 monthly); Builder $69/$89; Growth $189/mo (fee % not specified in snapshot)"
+          ],
+          [
+            "Uscreen",
+            "cohort-communities",
+            "flat_tier (commercial)",
+            "$49/mo annual, $49/mo monthly",
+            "Video membership tiers starting at $49/mo; Growth $149/mo; App Pro $449/mo (fee % not specified in snapshot)"
+          ],
+          [
+            "LifterLMS",
+            "cohort-communities",
+            "flat_tier (commercial)",
+            "$16.58/mo annual, $24.92/mo monthly",
+            "Earth Bundle $199/yr ($16.58/mo); additional WordPress LMS bundles at $299/yr and $799/yr (hosting excluded; fee % not specified in snapshot)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Worked Total Monthly Cost: Confirmed Fee Models ($0 to $25,000 GMV)",
+      "paragraphs": [
+        "This table isolates every hosted plan whose platform fee percentage is explicitly verified in the 2026-12-25 rate card snapshot: either 0% platform fee / 0% revenue share (Circle, Kajabi, Podia Shaker, Podia Earthquaker) or a stated percentage fee (Skool Hobby, Skool Pro, Podia Mover). All base amounts use annual-billing equivalents.",
+        "Formula used: Total Monthly Platform Cost = Annual-Equivalent Monthly Subscription + (Monthly GMV x Verified Platform Fee %). External payment processor fees are not included."
+      ],
+      "table": {
+        "headers": [
+          "Plan (Subscription + Platform Fee %)",
+          "$0 GMV",
+          "$1,000 GMV",
+          "$5,000 GMV",
+          "$10,000 GMV",
+          "$25,000 GMV"
+        ],
+        "rows": [
+          ["Skool Hobby ($9 + 10%)", "$9.00", "$109.00", "$509.00", "$1,009.00", "$2,509.00"],
+          ["Skool Pro ($99 + 2.9%)", "$99.00", "$128.00", "$244.00", "$389.00", "$824.00"],
+          ["Podia Mover ($42 + 5%)", "$42.00", "$92.00", "$292.00", "$542.00", "$1,292.00"],
+          ["Podia Shaker ($84 + 0%)", "$84.00", "$84.00", "$84.00", "$84.00", "$84.00"],
+          ["Podia Earthquaker ($150 + 0%)", "$150.00", "$150.00", "$150.00", "$150.00", "$150.00"],
+          ["Circle Professional ($89 + 0%)", "$89.00", "$89.00", "$89.00", "$89.00", "$89.00"],
+          ["Circle Business ($199 + 0%)", "$199.00", "$199.00", "$199.00", "$199.00", "$199.00"],
+          ["Circle Scale ($419 + 0%)", "$419.00", "$419.00", "$419.00", "$419.00", "$419.00"],
+          ["Kajabi Basic ($143 + 0%)", "$143.00", "$143.00", "$143.00", "$143.00", "$143.00"],
+          ["Kajabi Growth ($199 + 0%)", "$199.00", "$199.00", "$199.00", "$199.00", "$199.00"],
+          ["Kajabi Pro ($399 + 0%)", "$399.00", "$399.00", "$399.00", "$399.00", "$399.00"]
+        ]
+      }
+    },
+    {
+      "heading": "Base Subscription Comparison: Remaining Flat-Tier Plans ($0 to $25,000 GMV)",
+      "paragraphs": [
+        "For Mighty Networks, Bettermode, Heartbeat, FluentCommunity, Teachable, Uscreen, and LifterLMS, the verified 2026-12-25 snapshot records flat_tier subscription rates without a confirmed platform transaction fee percentage. To avoid inventing unverified fee percentages, the table below lists annual-equivalent base subscription cost only across the same $0 to $25,000 GMV columns.",
+        "WordPress plugins (FluentCommunity and LifterLMS) require separate WordPress hosting, backups, and plugin maintenance. Buyers evaluating Teachable, Uscreen, Mighty Networks, Heartbeat, or Bettermode should verify whether any add-on transaction fee, seat limit, or overage charge applies to their exact checkout workflow before comparing total spend directly against confirmed 0% plans."
+      ],
+      "table": {
+        "headers": [
+          "Plan (Base Subscription Only)",
+          "$0 GMV",
+          "$1,000 GMV",
+          "$5,000 GMV",
+          "$10,000 GMV",
+          "$25,000 GMV"
+        ],
+        "rows": [
+          ["FluentCommunity WP Annual ($8.25/mo, ~$99/yr)", "$8.25*", "$8.25*", "$8.25*", "$8.25*", "$8.25*"],
+          ["LifterLMS Earth Bundle ($16.58/mo, $199/yr)", "$16.58*", "$16.58*", "$16.58*", "$16.58*", "$16.58*"],
+          ["Teachable Starter ($29/mo)", "$29.00*", "$29.00*", "$29.00*", "$29.00*", "$29.00*"],
+          ["Heartbeat Starter ($40/mo, $490/yr)", "$40.00*", "$40.00*", "$40.00*", "$40.00*", "$40.00*"],
+          ["Uscreen Starter ($49/mo)", "$49.00*", "$49.00*", "$49.00*", "$49.00*", "$49.00*"],
+          ["Teachable Builder ($69/mo)", "$69.00*", "$69.00*", "$69.00*", "$69.00*", "$69.00*"],
+          ["Mighty Networks Starter ($79/mo)", "$79.00*", "$79.00*", "$79.00*", "$79.00*", "$79.00*"],
+          ["Heartbeat Growth ($124/mo, $1,490/yr)", "$124.00*", "$124.00*", "$124.00*", "$124.00*", "$124.00*"],
+          ["Bettermode Starter ($149/mo, $1,788/yr)", "$149.00*", "$149.00*", "$149.00*", "$149.00*", "$149.00*"],
+          ["Uscreen Growth ($149/mo)", "$149.00*", "$149.00*", "$149.00*", "$149.00*", "$149.00*"],
+          ["Teachable Growth ($189/mo)", "$189.00*", "$189.00*", "$189.00*", "$189.00*", "$189.00*"],
+          ["Mighty Networks Momentum ($209/mo)", "$209.00*", "$209.00*", "$209.00*", "$209.00*", "$209.00*"],
+          ["Mighty Networks Path to Pro ($419/mo)", "$419.00*", "$419.00*", "$419.00*", "$419.00*", "$419.00*"],
+          ["Uscreen App Pro ($449/mo)", "$449.00*", "$449.00*", "$449.00*", "$449.00*", "$449.00*"],
+          ["Bettermode Growth ($1,500/mo, $18,000/yr)", "$1,500.00*", "$1,500.00*", "$1,500.00*", "$1,500.00*", "$1,500.00*"]
+        ]
+      }
+    },
+    {
+      "heading": "Key Procurement Takeaways by Monthly Revenue Stage",
+      "paragraphs": [
+        "Percentage fees dramatically change vendor rankings once a community passes early validation revenue. At $0 GMV, Skool Hobby ($9/mo) beats every hosted competitor on upfront cash outlay. By $1,000/mo GMV, both Podia Shaker ($84/mo) and Circle Professional ($89/mo) are already cheaper than Skool Hobby ($109/mo), Skool Pro ($128/mo), and Podia Mover ($92/mo).",
+        "At $10,000/mo GMV, Skool Hobby reaches $1,009/mo ($12,108/yr), which is $920/mo ($11,040/yr) above Circle Professional ($89/mo, $1,068/yr). At $25,000/mo GMV, Skool Hobby hits $2,509/mo ($30,108/yr), Podia Mover hits $1,292/mo ($15,504/yr), and Skool Pro hits $824/mo ($9,888/yr), whereas Kajabi Basic remains $143/mo ($1,716/yr) and Circle Professional remains $89/mo ($1,068/yr)."
+      ],
+      "bullets": [
+        "Pre-revenue or free communities ($0 GMV): FluentCommunity (~$99/yr on existing WordPress), Skool Hobby ($9/mo), LifterLMS ($199/yr), Heartbeat Starter ($40/mo annual), or Teachable Starter ($29/mo annual) keep fixed burn minimal.",
+        "Early paid cohorts ($1,000-$5,000 GMV/mo): Audit migration cost early. Staying on Skool Hobby at $5,000/mo GMV costs $509/mo ($6,108/yr), whereas Circle Professional ($89/mo) saves $5,040/yr before card-processing fees.",
+        "Scaling paid programs ($10,000-$25,000 GMV/mo): Confirmed 0% revenue-share tiers (Circle $89/$199/$419, Podia Shaker $84 / Earthquaker $150, Kajabi $143/$199/$399) create large, predictable annual savings over percentage-fee plans.",
+        "Branded or enterprise community builds: Bettermode ($149/mo Starter to $1,500/mo Growth), Mighty Networks Path to Pro ($419/mo), Uscreen App Pro ($449/mo), and Circle Scale ($419/mo) bracket the upper tier of verified SaaS pricing."
+      ]
+    },
+    {
+      "heading": "Buyer Checklist Before Signing an Annual Plan",
+      "paragraphs": [
+        "Sticker price only captures part of a 12-month community or cohort budget. Use this checklist during procurement review before locking in annual billing."
+      ],
+      "bullets": [
+        "Confirm checkout fees in writing: Separate platform transaction fees from external payment processor fees, international card fees, and currency conversion fees.",
+        "Verify billing cadence math: Note minor vendor rounding between published monthly equivalents and billed annual totals (for example, Heartbeat Starter lists $40/mo annual and $490/yr, and Growth lists $124/mo and $1,490/yr).",
+        "Include WordPress hosting and operations: For FluentCommunity (~$99-$199/yr) and LifterLMS ($199/$299/$799/yr), add managed hosting, SMTP email delivery, security updates, and staff maintenance hours.",
+        "Model member and admin growth: Confirm whether tier upgrades trigger on member count, video bandwidth, mobile app publishing, or course limits over the next 12 months.",
+        "Test data export before committing: Check whether member lists, payment history, posts, and course files can be exported cleanly if you later move between platforms."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which hosted community or cohort platforms explicitly confirm 0% platform fee?",
+      "a": "In the 2026-12-25 GuildTuraco rate card snapshot, Circle ($89/$199/$419/mo), Podia Shaker ($84/mo) and Earthquaker ($150/mo), and Kajabi ($143/$199/$399/mo) explicitly state 0% platform fee or 0% revenue share. External payment processor fees are billed separately."
+    },
+    {
+      "q": "At what monthly GMV does Skool Hobby cost more than Circle Professional or Podia Shaker?",
+      "a": "Skool Hobby ($9/mo + 10% GMV) crosses Podia Shaker ($84/mo) at $750/mo GMV and crosses Circle Professional ($89/mo annual) at $800/mo GMV. It also crosses Kajabi Basic ($143/mo annual) at $1,340/mo GMV."
+    },
+    {
+      "q": "Why do FluentCommunity, LifterLMS, Heartbeat, Teachable, Uscreen, Mighty Networks, and Bettermode show an asterisk in the GMV table?",
+      "a": "Their verified rate card entries in our 2026-12-25 snapshot record flat_tier subscription rates without a stated platform fee percentage or an explicit 0% confirmation. Rather than guessing unverified fee rates, we show their annual-equivalent base subscription cost only and advise confirming plan checkout fees directly on each vendor's pricing page."
+    },
+    {
+      "q": "When does Skool Pro become cheaper than Skool Hobby?",
+      "a": "Skool Pro ($99/mo + 2.9% GMV) becomes cheaper than Skool Hobby ($9/mo + 10% GMV) above $1,267.61/mo GMV. Skool also notes 2 months free on annual billing and unlimited members and courses."
+    },
+    {
+      "q": "How do WordPress plugin costs compare with hosted platforms?",
+      "a": "FluentCommunity (~$99-$199/yr, $8.25/mo annual entry) and LifterLMS ($199/yr Earth Bundle, $299/yr, $799/yr) carry much lower software license prices than hosted SaaS suites, though buyers must budget separately for WordPress hosting, backups, email sending, and plugin upkeep."
+    }
+  ],
+  "sources": [
+    { "label": "Circle Pricing (Verified 2026-12-25)", "url": "https://circle.so/pricing" },
+    { "label": "Skool Pricing (Verified 2026-12-25)", "url": "https://www.skool.com/pricing" },
+    { "label": "Mighty Networks Pricing (Verified 2026-12-25)", "url": "https://www.mightynetworks.com/pricing" },
+    { "label": "Bettermode Pricing (Verified 2026-12-25)", "url": "https://bettermode.com/pricing" },
+    { "label": "Heartbeat Pricing (Verified 2026-12-25)", "url": "https://www.heartbeat.chat/pricing" },
+    { "label": "FluentCommunity (Verified 2026-12-25)", "url": "https://fluentcommunity.co/" },
+    { "label": "Kajabi Pricing (Verified 2026-12-25)", "url": "https://kajabi.com/pricing" },
+    { "label": "Podia Pricing (Verified 2026-12-25)", "url": "https://www.podia.com/pricing" },
+    { "label": "Teachable Pricing (Verified 2026-12-25)", "url": "https://teachable.com/pricing" },
+    { "label": "Uscreen Pricing (Verified 2026-12-25)", "url": "https://www.uscreen.tv/pricing/" },
+    { "label": "LifterLMS Pricing (Verified 2026-12-25)", "url": "https://lifterlms.com/pricing/" },
+    { "label": "GuildTuraco Directory", "url": "https://guildturaco.windseed.app" }
+  ]
+}

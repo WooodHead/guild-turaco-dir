@@ -1,0 +1,226 @@
+{
+  "slug": "membership-sites-and-transaction-fees-2026",
+  "title": "Membership Sites and Transaction Fee Break-Even Guide (2026)",
+  "subtitle": "Compare Ghost(Pro), Ghost MIT self-hosted, Memberstack, Memberful, and SureMembers, with exact break-even GMV math against flat 0% community and course platforms.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational pricing, fee %, and SPDX reference only. NOT legal counsel, nonprofit tax-exemption status, or payment compliance certification. External payment processor fees, taxes, hosting, email delivery, and custom development costs are excluded unless explicitly listed.",
+  "sections": [
+    {
+      "heading": "Executive Summary and Scope",
+      "paragraphs": [
+        "All rate cards in this guide were verified on 2026-12-25 inside the GuildTuraco catalog (https://guildturaco.windseed.app), which tracks 179 platforms across 5 categories, including membership-sites (32 platforms). Thirty-three platforms have modeled pricing or open-source records (15 commercial, 2 freemium, and 16 clean-SPDX active OSS repositories totaling 280,665 stars with 0 archived); 146 remain quote-based.",
+        "This guide evaluates five core membership-site stacks—Ghost(Pro), Ghost MIT self-hosted, Memberstack, Memberful, and SureMembers—and then calculates exact break-even monthly GMV between flat_plus_pct plans (Skool Hobby, Skool Pro, Podia Mover, Memberstack Basic) and confirmed 0% fee flat plans (Ghost(Pro), Podia Shaker, Circle Professional, Kajabi Basic)."
+      ],
+      "bullets": [
+        "Zero software license option: TryGhost/Ghost (ghost-oss, MIT license, 56,098 stars, pushed 2026-12-25, active) costs $0 in license fees when self-hosted (server and email infrastructure billed separately).",
+        "Lowest annual plugin fee: SureMembers Single Site costs $5.75/mo annual ($69/yr), $8.25/mo monthly, or $99/yr.",
+        "Lowest managed publishing tiers with 0% fee: Ghost(Pro) Starter $15/mo annual (1k members), Publisher $29/mo, and Business $199/mo (10k members, 0% fee).",
+        "Key percentage-fee crossovers vs. Circle Professional ($89/mo annual): Skool Hobby crosses at $800/mo GMV, Podia Mover at $940/mo GMV, and Memberstack Basic at $1,600/mo GMV."
+      ]
+    },
+    {
+      "heading": "2026 Verified Membership-Site Rate Cards",
+      "paragraphs": [
+        "Membership software splits cleanly into three cost structures: hosted 0% fee publishing, self-hosted software with separate infrastructure bills, and paywall layers that charge a monthly subscription plus a transaction percentage.",
+        "Notice that Memberful states a transaction fee per plan without publishing a single flat % in our 2026-12-25 verified snapshot. We list Memberful accurately without guessing its fee percentage."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Model / License",
+          "Entry Cost (Annual / Monthly)",
+          "Verified Tiers and Transaction Fee Terms"
+        ],
+        "rows": [
+          [
+            "Ghost(Pro)",
+            "flat_tier (commercial)",
+            "$15/mo annual, $18/mo monthly",
+            "Starter $15/mo annual (1k members); Publisher $29/mo; Business $199/mo (10k members, 0% fee)"
+          ],
+          [
+            "Ghost (TryGhost/Ghost)",
+            "OSS (MIT, ghost-oss)",
+            "$0 software license",
+            "56,098 GitHub stars, pushed 2026-12-25, active; self-hosting, backups, and email delivery costs excluded"
+          ],
+          [
+            "Memberstack",
+            "flat_plus_pct (freemium)",
+            "$25/mo annual, $29/mo monthly + 4% GMV",
+            "Free until launch; Basic $25/mo annual ($29 monthly) + 4% platform fee (lower % on higher tiers)"
+          ],
+          [
+            "Memberful",
+            "flat_tier (commercial)",
+            "$49/mo annual, $49/mo monthly",
+            "Publisher membership paywall starting at $49/mo (+ transaction fee per plan; exact % omitted in snapshot)"
+          ],
+          [
+            "SureMembers",
+            "flat_tier (commercial)",
+            "$5.75/mo annual, $8.25/mo monthly",
+            "WordPress membership access plugin at $69/yr or $99/yr (WordPress hosting excluded; fee % not specified in snapshot)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Worked Monthly Platform Cost ($0 to $25,000 GMV)",
+      "paragraphs": [
+        "Before calculating crossovers, it helps to compare absolute monthly spend at five realistic revenue checkpoints. All subscription baselines below use verified annual-billing equivalents and explicitly verified platform fee percentages (excluding external payment processor charges and separate self-hosting bills)."
+      ],
+      "table": {
+        "headers": [
+          "Plan (Subscription + Platform Fee %)",
+          "$0 GMV",
+          "$1,000 GMV",
+          "$5,000 GMV",
+          "$10,000 GMV",
+          "$25,000 GMV"
+        ],
+        "rows": [
+          ["Ghost MIT self-hosted ($0 + 0% license)", "$0.00*", "$0.00*", "$0.00*", "$0.00*", "$0.00*"],
+          ["SureMembers Single Site ($5.75/mo, $69/yr)", "$5.75*", "$5.75*", "$5.75*", "$5.75*", "$5.75*"],
+          ["Ghost(Pro) Starter (1k members, $15 + 0%)", "$15.00", "$15.00", "$15.00", "$15.00", "$15.00"],
+          ["Ghost(Pro) Publisher ($29 + 0%)", "$29.00", "$29.00", "$29.00", "$29.00", "$29.00"],
+          ["Ghost(Pro) Business (10k members, $199 + 0%)", "$199.00", "$199.00", "$199.00", "$199.00", "$199.00"],
+          ["Memberstack Basic ($25 + 4%)", "$25.00", "$65.00", "$225.00", "$425.00", "$1,025.00"],
+          ["Podia Mover ($42 + 5%)", "$42.00", "$92.00", "$292.00", "$542.00", "$1,292.00"],
+          ["Podia Shaker ($84 + 0%)", "$84.00", "$84.00", "$84.00", "$84.00", "$84.00"],
+          ["Circle Professional ($89 + 0%)", "$89.00", "$89.00", "$89.00", "$89.00", "$89.00"],
+          ["Skool Hobby ($9 + 10%)", "$9.00", "$109.00", "$509.00", "$1,009.00", "$2,509.00"],
+          ["Skool Pro ($99 + 2.9%)", "$99.00", "$128.00", "$244.00", "$389.00", "$824.00"],
+          ["Kajabi Basic ($143 + 0%)", "$143.00", "$143.00", "$143.00", "$143.00", "$143.00"]
+        ]
+      }
+    },
+    {
+      "heading": "Exact Break-Even GMV Matrix: flat_plus_pct vs. Flat 0% Platforms",
+      "paragraphs": [
+        "Break-even monthly GMV tells you the exact revenue level where a flat 0% subscription matches a lower-base percentage-fee plan. The formula is: Break-Even Monthly GMV = (Flat Monthly Cost - Variable Plan Base) / Variable Plan Fee %. Below the threshold, the percentage-fee plan costs less; above it, the flat 0% platform saves money every month.",
+        "Values use annual-billing equivalents from the 2026-12-25 verified rate cards. When a flat 0% plan already has a lower or equal base fee than the percentage-fee plan, the flat 0% plan is cheaper starting at $0 GMV. Note that Ghost(Pro) Starter caps at 1k members and Business caps at 10k members, while Circle Professional includes unlimited members."
+      ],
+      "table": {
+        "headers": [
+          "flat_plus_pct Plan",
+          "vs. Ghost(Pro) Starter ($15)",
+          "vs. Ghost(Pro) Publisher ($29)",
+          "vs. Podia Shaker ($84)",
+          "vs. Circle Pro ($89)",
+          "vs. Kajabi Basic ($143)",
+          "vs. Ghost(Pro) Business ($199)"
+        ],
+        "rows": [
+          [
+            "Skool Hobby ($9 + 10%)",
+            "$60.00/mo ($720/yr)",
+            "$200.00/mo ($2,400/yr)",
+            "$750.00/mo ($9,000/yr)",
+            "$800.00/mo ($9,600/yr)",
+            "$1,340.00/mo ($16,080/yr)",
+            "$1,900.00/mo ($22,800/yr)"
+          ],
+          [
+            "Skool Pro ($99 + 2.9%)",
+            "Cheaper from $0",
+            "Cheaper from $0",
+            "Cheaper from $0",
+            "Cheaper from $0",
+            "$1,517.24/mo ($18,206.90/yr)",
+            "$3,448.28/mo ($41,379.31/yr)"
+          ],
+          [
+            "Podia Mover ($42 + 5%)",
+            "Cheaper from $0",
+            "Cheaper from $0",
+            "$840.00/mo ($10,080/yr)",
+            "$940.00/mo ($11,280/yr)",
+            "$2,020.00/mo ($24,240/yr)",
+            "$3,140.00/mo ($37,680/yr)"
+          ],
+          [
+            "Memberstack Basic ($25 + 4%)",
+            "Cheaper from $0",
+            "$100.00/mo ($1,200/yr)",
+            "$1,475.00/mo ($17,700/yr)",
+            "$1,600.00/mo ($19,200/yr)",
+            "$2,950.00/mo ($35,400/yr)",
+            "$4,350.00/mo ($52,200/yr)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Intra-Vendor, Cross-Fee, and Monthly-Billing Break-Evens",
+      "paragraphs": [
+        "Buyers often upgrade inside the same vendor first, or test tools on month-to-month billing before switching to annual contracts. These secondary crossover points prevent costly delays."
+      ],
+      "table": {
+        "headers": [
+          "Comparison Pair",
+          "Exact Break-Even Monthly GMV",
+          "Procurement Note"
+        ],
+        "rows": [
+          ["Skool Hobby ($9 + 10%) vs. Skool Pro ($99 + 2.9%)", "$1,267.61/mo", "Annual billing on Skool also notes 2 months free"],
+          ["Podia Mover ($42 + 5%) vs. Podia Shaker ($84 + 0%)", "$840.00/mo", "On monthly billing ($52 + 5%) vs. Shaker ($84), crossover drops to $640.00/mo"],
+          ["Skool Hobby ($9 + 10%) vs. Memberstack Basic ($25 + 4%)", "$266.67/mo", "Memberstack Basic becomes cheaper than Skool Hobby above $266.67/mo GMV"],
+          ["Skool Hobby ($9 + 10%) vs. Podia Mover ($42 + 5%)", "$660.00/mo", "Podia Mover annual beats Skool Hobby above $660.00/mo GMV"],
+          ["Podia Mover ($42 + 5%) vs. Skool Pro ($99 + 2.9%)", "$2,714.29/mo", "Skool Pro beats Podia Mover above $2,714.29/mo GMV"],
+          ["Memberstack Basic ($25 + 4%) vs. Skool Pro ($99 + 2.9%)", "$6,727.27/mo", "Skool Pro beats Memberstack Basic above $6,727.27/mo GMV (higher Memberstack tiers charge lower %)"],
+          ["Skool Hobby ($9 + 10%) vs. Circle monthly ($99)", "$900.00/mo", "Circle monthly billing moves the crossover up by $100/mo GMV vs. annual ($89)"],
+          ["Memberstack Basic monthly ($29 + 4%) vs. Circle monthly ($99)", "$1,750.00/mo", "On annual billing ($25 + 4% vs. $89), crossover is $1,600.00/mo GMV"],
+          ["Skool Hobby ($9 + 10%) vs. Kajabi monthly ($179)", "$1,700.00/mo", "Switching Kajabi to annual ($143) pulls crossover down to $1,340.00/mo GMV"],
+          ["Memberstack Basic monthly ($29 + 4%) vs. Kajabi monthly ($179)", "$3,750.00/mo", "On annual billing ($25 + 4% vs. $143), crossover is $2,950.00/mo GMV"]
+        ]
+      }
+    },
+    {
+      "heading": "Choosing Between Self-Hosted OSS, Plugins, and Hosted Paywalls",
+      "paragraphs": [
+        "Fee percentages are only one variable. Choosing the cheapest checkout rate still loses money if it adds heavy developer maintenance or slows your launch schedule."
+      ],
+      "bullets": [
+        "Ghost MIT self-hosted ($0 license) vs. Ghost(Pro) ($15/$29/$199): Self-hosting TryGhost/Ghost (MIT, 56,098 stars, pushed 2026-12-25) removes license cost and keeps full code control, yet you pay for VPS hosting, backups, upgrades, and transactional email. For small lists under 1k members, Ghost(Pro) Starter at $15/mo annual ($18/mo monthly) often costs less than engineer time.",
+        "Memberstack ($25/mo annual + 4% GMV) vs. flat 0% SaaS: Free until launch makes Memberstack low-risk for validating an existing custom site. Once monthly GMV hits $10,000/mo, the Basic 4% fee pushes monthly spend to $425/mo ($5,100/yr)—$336/mo ($4,032/yr) above Circle Professional ($89/mo) and $282/mo ($3,384/yr) above Kajabi Basic ($143/mo), unless you upgrade to a higher Memberstack tier with a lower % fee.",
+        "SureMembers ($69/yr or $99/yr): Best suited for teams already running WordPress who only need access gating without changing CMS. Budget WordPress hosting and plugin upkeep separately.",
+        "Memberful ($49/mo): Built as a publisher membership paywall starting at $49/mo on both annual and monthly billing. Because transaction fee % varies per plan and is omitted from our 2026-12-25 snapshot, confirm your exact tier fee directly on memberful.com/pricing/ before finalizing TCO.",
+        "Annual savings check at $25,000/mo GMV: Compared with Circle Professional ($89/mo, $1,068/yr), Skool Hobby adds $29,040/yr, Podia Mover adds $14,436/yr, Memberstack Basic adds $11,232/yr, and Skool Pro adds $8,820/yr."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the exact break-even GMV formula comparing a percentage-fee plan to a flat 0% plan?",
+      "a": "Break-Even Monthly GMV = (Flat 0% Monthly Cost - Variable Plan Base Fee) / Variable Plan Fee %. For example, comparing Podia Mover ($42 + 5%) to Circle Professional ($89 + 0%) gives ($89 - $42) / 0.05 = $940.00/mo GMV."
+    },
+    {
+      "q": "Does Ghost(Pro) charge a platform transaction fee?",
+      "a": "In the 2026-12-25 verified snapshot, Ghost(Pro) lists Starter $15/mo annual (1k members), Publisher $29/mo, and Business $199/mo (10k members, 0% fee). External payment processor fees are billed separately."
+    },
+    {
+      "q": "How much does Ghost MIT self-hosted cost?",
+      "a": "The TryGhost/Ghost open-source repository (ghost-oss, MIT license, 56,098 stars, pushed 2026-12-25, active) has a $0 software license fee. You still pay separately for hosting servers, backups, domain, email delivery, and engineering upkeep."
+    },
+    {
+      "q": "When is Memberstack Basic more expensive than Kajabi Basic or Circle Professional?",
+      "a": "On annual billing, Memberstack Basic ($25/mo + 4% GMV) crosses Circle Professional ($89/mo) at $1,600.00/mo GMV, Podia Shaker ($84/mo) at $1,475.00/mo GMV, and Kajabi Basic ($143/mo) at $2,950.00/mo GMV. Note that Memberstack states lower platform fee percentages are available on higher tiers."
+    },
+    {
+      "q": "Why is Memberful's exact transaction fee % omitted from the break-even table?",
+      "a": "Our verified 2026-12-25 snapshot records Memberful at $49/mo annual or monthly with '+ transaction fee per plan' and does not specify a single verified percentage. We exclude unverified fee rates from worked tables and advise confirming plan-level fees directly on Memberful's pricing page."
+    }
+  ],
+  "sources": [
+    { "label": "Ghost(Pro) Pricing (Verified 2026-12-25)", "url": "https://ghost.org/pricing/" },
+    { "label": "Memberstack Pricing (Verified 2026-12-25)", "url": "https://www.memberstack.com/pricing" },
+    { "label": "Memberful Pricing (Verified 2026-12-25)", "url": "https://memberful.com/pricing/" },
+    { "label": "SureMembers Pricing (Verified 2026-12-25)", "url": "https://suremembers.com/pricing/" },
+    { "label": "Skool Pricing (Verified 2026-12-25)", "url": "https://www.skool.com/pricing" },
+    { "label": "Podia Pricing (Verified 2026-12-25)", "url": "https://www.podia.com/pricing" },
+    { "label": "Circle Pricing (Verified 2026-12-25)", "url": "https://circle.so/pricing" },
+    { "label": "Kajabi Pricing (Verified 2026-12-25)", "url": "https://kajabi.com/pricing" },
+    { "label": "GuildTuraco Directory", "url": "https://guildturaco.windseed.app" }
+  ]
+}

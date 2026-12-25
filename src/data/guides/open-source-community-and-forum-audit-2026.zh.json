@@ -1,0 +1,284 @@
+{
+  "slug": "open-source-community-and-forum-audit-2026",
+  "title": "2026 开源社区、论坛与会员系统 SPDX 许可核验报告",
+  "subtitle": "2026-12-25 完整核验 16 个活跃且明确 SPDX 许可的开源仓库（合计 280,665 星标，0 个已归档），并列出 6 个因 NOASSERTION 排除的仓库。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本报告仅提供公开价格、费率百分比与 SPDX 许可信息参考，不构成法律意见、开源许可法律咨询、非营利免税资格认定或支付合规认证。NOASSERTION 仅反映 GitHub 自动识别许可的结果，不代表项目闭源；部署或二次分发前，请由持牌律师核查各仓库的 LICENSE 原文。",
+  "sections": [
+    {
+      "heading": "核验结论与收录规则",
+      "paragraphs": [
+        "2026-12-25，GuildTuraco 对 22 个候选开源社区、论坛、出版、聊天和协会仓库执行两项入选条件：（1）未归档（archived=False）；（2）GitHub 返回明确的 SPDX 许可标识，而不是 NOASSERTION。",
+        "共有 16 个仓库通过两项条件并进入 GuildTuraco 开源列表（属于 179 个平台中 33 个可建模平台的一部分），合计 280,665 个 GitHub 星标，已归档数为 0。其余 6 个未归档仓库返回 NOASSERTION，暂不计入开源列表，仅在本报告中列出供核查。"
+      ],
+      "bullets": [
+        "入选明确 SPDX 的活跃仓库：16 个（合计 280,665 星标，0 个已归档）。",
+        "排除的 NOASSERTION 仓库（仅作核查记录）：6 个（合计 97,829 星标，均为 archived=False）。",
+        "宽松许可（MIT + Apache-2.0）：4 个仓库，共 105,159 星标（占明确 SPDX 总星标 37.5%）。",
+        "强传染性许可（GPL-2.0 + GPL-3.0 + AGPL-3.0）：12 个仓库，共 175,506 星标（占 62.5%）。"
+      ]
+    },
+    {
+      "heading": "全部 16 个活跃且明确 SPDX 的开源仓库（合计 280,665 星标）",
+      "paragraphs": [
+        "下表逐项保留 GuildTuraco 在 2026-12-25 核验到的完整仓库名、目录标识、SPDX 许可、星标数与最近推送日期，按星标从高到低排列。需特别注意：fluxbb/fluxbb 在 GitHub 上仍为未归档活跃状态（archived=False），但最近一次推送停留在 2023-03-06，选型时应将更新频率纳入安全评估。"
+      ],
+      "table": {
+        "headers": [
+          "仓库名",
+          "目录标识",
+          "所属分类",
+          "SPDX 许可",
+          "GitHub 星标",
+          "最近推送",
+          "状态"
+        ],
+        "rows": [
+          ["TryGhost/Ghost", "ghost-oss", "membership-sites", "MIT", "56,098", "2026-12-25", "active"],
+          ["mastodon/mastodon", "mastodon-oss", "community-platforms", "AGPL-3.0", "50,886", "2026-12-25", "active"],
+          ["discourse/discourse", "discourse-oss", "customer-forums", "GPL-2.0", "48,222", "2026-12-25", "active"],
+          ["zulip/zulip", "zulip-oss", "customer-forums", "Apache-2.0", "26,553", "2026-12-25", "active"],
+          ["forem/forem", "forem-oss", "customer-forums", "AGPL-3.0", "22,861", "2026-12-24", "active"],
+          ["apache/answer", "apache-answer-oss", "customer-forums", "Apache-2.0", "15,731", "2026-12-23", "active"],
+          ["NodeBB/NodeBB", "nodebb-oss", "customer-forums", "GPL-3.0", "15,267", "2026-12-25", "active"],
+          ["LemmyNet/lemmy", "lemmy-oss", "customer-forums", "AGPL-3.0", "14,725", "2026-12-21", "active"],
+          ["element-hq/element-web", "element-web-oss", "community-platforms", "AGPL-3.0", "13,725", "2026-12-25", "active"],
+          ["flarum/framework", "flarum-oss", "customer-forums", "MIT", "6,777", "2026-12-25", "active"],
+          ["rafalp/Misago", "misago-oss", "customer-forums", "GPL-2.0", "2,779", "2026-12-25", "active"],
+          ["phpbb/phpbb", "phpbb-oss", "customer-forums", "GPL-2.0", "2,117", "2026-12-25", "active"],
+          ["decidim/decidim", "decidim-oss", "community-platforms", "AGPL-3.0", "1,878", "2026-12-25", "active"],
+          ["friendica/friendica", "friendica-oss", "community-platforms", "AGPL-3.0", "1,702", "2026-12-25", "active"],
+          ["civicrm/civicrm-core", "civicrm-oss", "association-mgmt", "AGPL-3.0", "801", "2026-12-25", "active"],
+          ["fluxbb/fluxbb", "fluxbb-oss", "customer-forums", "GPL-2.0", "543", "2023-03-06", "active"],
+          ["合计（16 个活跃，0 个已归档）", "-", "4 个分类", "5 种 SPDX", "280,665", "核验于 2026-12-25", "active"]
+        ]
+      }
+    },
+    {
+      "heading": "按 SPDX 许可与分类统计",
+      "paragraphs": [
+        "AGPL-3.0 在仓库数量（16 个里占 7 个）和星标总数（106,578）两项上均排第一，主要集中在联邦社交、公共议事与非营利 CRM。宽松许可则在出版（MIT）、论坛（MIT）、问答（Apache-2.0）和话题聊天（Apache-2.0）方向都有成熟选择。"
+      ],
+      "table": {
+        "headers": [
+          "SPDX 许可",
+          "许可类别",
+          "仓库数",
+          "合计星标",
+          "包含仓库"
+        ],
+        "rows": [
+          [
+            "AGPL-3.0",
+            "网络传染性许可",
+            "7",
+            "106,578",
+            "mastodon/mastodon, forem/forem, LemmyNet/lemmy, element-hq/element-web, decidim/decidim, friendica/friendica, civicrm/civicrm-core"
+          ],
+          [
+            "MIT",
+            "宽松许可",
+            "2",
+            "62,875",
+            "TryGhost/Ghost, flarum/framework"
+          ],
+          [
+            "GPL-2.0",
+            "传染性许可",
+            "4",
+            "53,661",
+            "discourse/discourse, rafalp/Misago, phpbb/phpbb, fluxbb/fluxbb"
+          ],
+          [
+            "Apache-2.0",
+            "宽松许可",
+            "2",
+            "42,284",
+            "zulip/zulip, apache/answer"
+          ],
+          [
+            "GPL-3.0",
+            "传染性许可",
+            "1",
+            "15,267",
+            "NodeBB/NodeBB"
+          ],
+          [
+            "合计",
+            "全部明确 SPDX",
+            "16",
+            "280,665",
+            "16 个活跃，0 个已归档"
+          ]
+        ]
+      },
+      "bullets": [
+        "customer-forums（目录共 36 个）：含 10 个明确 SPDX 开源仓库，合计 155,575 星标。",
+        "community-platforms（目录共 38 个）：含 4 个明确 SPDX 开源仓库，合计 68,191 星标。",
+        "membership-sites（目录共 32 个）：含 1 个明确 SPDX 开源仓库（TryGhost/Ghost），56,098 星标。",
+        "association-mgmt（目录共 38 个）：含 1 个明确 SPDX 开源仓库（civicrm/civicrm-core），801 星标。",
+        "cohort-communities（目录共 35 个）：本次核验中无明确 SPDX 开源仓库。"
+      ]
+    },
+    {
+      "heading": "全部 6 个排除的 NOASSERTION 仓库（仅作核查记录）",
+      "paragraphs": [
+        "以下 6 个未归档仓库在 2026-12-25 检测时均返回 NOASSERTION，因此暂未计入 GuildTuraco 的开源列表。常见原因包括双许可、开源核心搭配商业企业目录，或自定义许可文本导致 GitHub 自动解析无法给出单一标准标识。"
+      ],
+      "table": {
+        "headers": [
+          "仓库名",
+          "GitHub SPDX 结果",
+          "GitHub 星标",
+          "最近推送",
+          "归档标记",
+          "目录处理状态"
+        ],
+        "rows": [
+          ["RocketChat/Rocket.Chat", "NOASSERTION", "46,819", "2026-12-25", "archived=False", "排除于开源列表之外"],
+          ["mattermost/mattermost", "NOASSERTION", "39,942", "2026-12-25", "archived=False", "排除于开源列表之外"],
+          ["humhub/humhub", "NOASSERTION", "6,808", "2026-12-24", "archived=False", "排除于开源列表之外"],
+          ["coralproject/talk", "NOASSERTION", "2,014", "2026-12-18", "archived=False", "排除于开源列表之外"],
+          ["Elgg/Elgg", "NOASSERTION", "1,683", "2026-12-17", "archived=False", "排除于开源列表之外"],
+          ["tendenci/tendenci", "NOASSERTION", "563", "2026-12-24", "archived=False", "排除于开源列表之外"]
+        ]
+      },
+      "bullets": [
+        "被排除不代表项目闭源或不可用：若团队打算使用 RocketChat/Rocket.Chat、mattermost/mattermost、humhub/humhub、coralproject/talk、Elgg/Elgg 或 tendenci/tendenci，请与律师一起逐项核查仓库内的许可目录、企业版附加目录与贡献者协议。",
+        "上述 6 个排除仓库合计 97,829 星标，未计入 280,665 的明确 SPDX 总星标。"
+      ]
+    },
+    {
+      "heading": "采购与维护风险检查项",
+      "paragraphs": [
+        "通过 SPDX 许可核验只是上线自建社区软件的第一步，正式投入使用前还需核对以下事项："
+      ],
+      "bullets": [
+        "查看代码推送频率：16 个入选仓库里有 15 个在 2026-12-21 至 2026-12-25 期间有推送，而 fluxbb/fluxbb 最近推送为 2023-03-06。选择更新间隔较长的项目前，请核实安全补丁覆盖情况。",
+        "单独核查插件与主题许可：即使核心仓库是 MIT（如 TryGhost/Ghost、flarum/framework），第三方扩展也可能采用付费或传染性许可。",
+        "注意商标与品牌使用规范：MIT、Apache-2.0、GPL 与 AGPL 授权的是代码使用范围，不包含原项目名称和图标的商标权利。",
+        "独立核验合规要求：隐私保护、内容审核、支付通道规则及非营利免税资格均需单独审核，不能以开源许可替代。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "2026 年共有多少个仓库通过 GuildTuraco 的明确 SPDX 开源核验？",
+      "a": "共有 16 个活跃且未归档仓库通过核验，截至 2026-12-25 合计 280,665 个 GitHub 星标，已归档数为 0。"
+    },
+    {
+      "q": "为什么 RocketChat/Rocket.Chat 和 mattermost/mattermost 没有进入开源列表？",
+      "a": "它们连同 humhub/humhub、coralproject/talk、Elgg/Elgg 与 tendenci/tendenci 共 6 个仓库，在 2026-12-25 的 GitHub SPDX 自动检测中均返回 NOASSERTION。GuildTuraco 不对模糊许可做主观猜测，因此统一排除在明确许可列表之外；选型团队可请律师直接查看各仓库 LICENSE 文件。"
+    },
+    {
+      "q": "16 个入选仓库里有已归档的项目吗？",
+      "a": "没有。16 个仓库的归档标记均为 False（0 个已归档）。但 fluxbb/fluxbb 最近推送时间为 2023-03-06，评估长期安全维护时需特别留意。"
+    },
+    {
+      "q": "哪些明确 SPDX 仓库采用 MIT 或 Apache-2.0 许可？",
+      "a": "MIT 包含 TryGhost/Ghost（56,098 星标）与 flarum/framework（6,777 星标）；Apache-2.0 包含 zulip/zulip（26,553 星标）与 apache/answer（15,731 星标）。这 4 个宽松许可仓库合计 105,159 星标。"
+    },
+    {
+      "q": "TryGhost/Ghost 在列是否说明 Ghost(Pro) 托管服务免费？",
+      "a": "不是。TryGhost/Ghost 是采用 MIT 许可的自建开源仓库（56,098 星标）。Ghost(Pro) 为独立的商业托管服务，2026-12-25 核验到 Starter（1k 会员）年付 $15/月、月付 $18/月，Publisher $29/月，Business $199/月。"
+    },
+    {
+      "q": "本报告是否构成 AGPL-3.0 或 GPL 合规法律意见？",
+      "a": "不构成。本报告仅为公开价格与 SPDX 许可信息参考，不提供法律意见、许可咨询、非营利免税资格认定或支付合规认证。修改或对外分发传染性许可软件前请咨询持牌律师。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "GuildTuraco 目录与核验说明",
+      "url": "https://guildturaco.windseed.app"
+    },
+    {
+      "label": "TryGhost/Ghost",
+      "url": "https://github.com/TryGhost/Ghost"
+    },
+    {
+      "label": "mastodon/mastodon",
+      "url": "https://github.com/mastodon/mastodon"
+    },
+    {
+      "label": "discourse/discourse",
+      "url": "https://github.com/discourse/discourse"
+    },
+    {
+      "label": "zulip/zulip",
+      "url": "https://github.com/zulip/zulip"
+    },
+    {
+      "label": "forem/forem",
+      "url": "https://github.com/forem/forem"
+    },
+    {
+      "label": "apache/answer",
+      "url": "https://github.com/apache/answer"
+    },
+    {
+      "label": "NodeBB/NodeBB",
+      "url": "https://github.com/NodeBB/NodeBB"
+    },
+    {
+      "label": "LemmyNet/lemmy",
+      "url": "https://github.com/LemmyNet/lemmy"
+    },
+    {
+      "label": "element-hq/element-web",
+      "url": "https://github.com/element-hq/element-web"
+    },
+    {
+      "label": "flarum/framework",
+      "url": "https://github.com/flarum/framework"
+    },
+    {
+      "label": "rafalp/Misago",
+      "url": "https://github.com/rafalp/Misago"
+    },
+    {
+      "label": "phpbb/phpbb",
+      "url": "https://github.com/phpbb/phpbb"
+    },
+    {
+      "label": "decidim/decidim",
+      "url": "https://github.com/decidim/decidim"
+    },
+    {
+      "label": "friendica/friendica",
+      "url": "https://github.com/friendica/friendica"
+    },
+    {
+      "label": "civicrm/civicrm-core",
+      "url": "https://github.com/civicrm/civicrm-core"
+    },
+    {
+      "label": "fluxbb/fluxbb",
+      "url": "https://github.com/fluxbb/fluxbb"
+    },
+    {
+      "label": "RocketChat/Rocket.Chat（NOASSERTION 已排除）",
+      "url": "https://github.com/RocketChat/Rocket.Chat"
+    },
+    {
+      "label": "mattermost/mattermost（NOASSERTION 已排除）",
+      "url": "https://github.com/mattermost/mattermost"
+    },
+    {
+      "label": "humhub/humhub（NOASSERTION 已排除）",
+      "url": "https://github.com/humhub/humhub"
+    },
+    {
+      "label": "coralproject/talk（NOASSERTION 已排除）",
+      "url": "https://github.com/coralproject/talk"
+    },
+    {
+      "label": "Elgg/Elgg（NOASSERTION 已排除）",
+      "url": "https://github.com/Elgg/Elgg"
+    },
+    {
+      "label": "tendenci/tendenci（NOASSERTION 已排除）",
+      "url": "https://github.com/tendenci/tendenci"
+    }
+  ]
+}

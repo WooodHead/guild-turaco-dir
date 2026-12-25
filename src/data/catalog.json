@@ -1,0 +1,2048 @@
+{
+  "verifiedDate": "2026-12-25",
+  "items": [
+    {
+      "slug": "bettermode",
+      "name": "Bettermode",
+      "cat": "community-platforms",
+      "model": "commercial",
+      "desc": "Enterprise customer community and product support hub.",
+      "url": "https://bettermode.com",
+      "pricingUrl": "https://bettermode.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 149,
+        "monthlyRate": 199,
+        "note": "Starter $149/mo annual ($1,788/yr); Growth $1,500/mo annual ($18,000/yr)",
+        "sourceUrl": "https://bettermode.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "circle",
+      "name": "Circle",
+      "cat": "community-platforms",
+      "model": "commercial",
+      "desc": "All-in-one community spaces, events, AI, and courses.",
+      "url": "https://circle.so",
+      "pricingUrl": "https://circle.so/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Professional",
+        "annualMonthly": 89,
+        "monthlyRate": 99,
+        "note": "Professional $89/mo; Business $199/mo; Scale $419/mo (unlimited members, 0% platform fee)",
+        "sourceUrl": "https://circle.so/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "fluentcommunity",
+      "name": "FluentCommunity",
+      "cat": "community-platforms",
+      "model": "commercial",
+      "desc": "Self-hosted WordPress community and course plugin.",
+      "url": "https://fluentcommunity.co",
+      "pricingUrl": "https://fluentcommunity.co/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "WordPress Annual",
+        "annualMonthly": 8.25,
+        "monthlyRate": 10,
+        "note": "Self-hosted WordPress plugin licensed yearly from ~$99-$199/yr",
+        "sourceUrl": "https://fluentcommunity.co/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "heartbeat",
+      "name": "Heartbeat",
+      "cat": "community-platforms",
+      "model": "commercial",
+      "desc": "Community chat, events, docs, and cohort rooms.",
+      "url": "https://www.heartbeat.chat",
+      "pricingUrl": "https://www.heartbeat.chat/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 40,
+        "monthlyRate": 49,
+        "note": "Starter $40/mo annual ($490/yr, $49 monthly); Growth $124/mo ($1,490/yr, $149 monthly)",
+        "sourceUrl": "https://www.heartbeat.chat/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "mightynetworks",
+      "name": "Mighty Networks",
+      "cat": "community-platforms",
+      "model": "commercial",
+      "desc": "Branded creator communities with Cohost AI tools.",
+      "url": "https://www.mightynetworks.com",
+      "pricingUrl": "https://www.mightynetworks.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 79,
+        "monthlyRate": 99,
+        "note": "Starter $79/mo annual; Momentum $209/mo annual; Path to Pro $419/mo annual",
+        "sourceUrl": "https://www.mightynetworks.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "decidim-oss",
+      "name": "Decidim",
+      "cat": "community-platforms",
+      "model": "oss",
+      "desc": "Open-source participatory democracy and civic portal.",
+      "url": "https://decidim.org",
+      "pricingUrl": "https://github.com/decidim/decidim",
+      "rate": null,
+      "oss": {
+        "repo": "decidim/decidim",
+        "license": "AGPL-3.0",
+        "stars": 1878,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "element-web-oss",
+      "name": "Element",
+      "cat": "community-platforms",
+      "model": "oss",
+      "desc": "Open-source Matrix client for encrypted communities.",
+      "url": "https://element.io",
+      "pricingUrl": "https://github.com/element-hq/element-web",
+      "rate": null,
+      "oss": {
+        "repo": "element-hq/element-web",
+        "license": "AGPL-3.0",
+        "stars": 13725,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "friendica-oss",
+      "name": "Friendica",
+      "cat": "community-platforms",
+      "model": "oss",
+      "desc": "Open-source decentralized social network server.",
+      "url": "https://friendi.ca",
+      "pricingUrl": "https://github.com/friendica/friendica",
+      "rate": null,
+      "oss": {
+        "repo": "friendica/friendica",
+        "license": "AGPL-3.0",
+        "stars": 1702,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "mastodon-oss",
+      "name": "Mastodon",
+      "cat": "community-platforms",
+      "model": "oss",
+      "desc": "Open-source decentralized microblogging community server.",
+      "url": "https://joinmastodon.org",
+      "pricingUrl": "https://github.com/mastodon/mastodon",
+      "rate": null,
+      "oss": {
+        "repo": "mastodon/mastodon",
+        "license": "AGPL-3.0",
+        "stars": 50886,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "almabase",
+      "name": "Almabase",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://www.almabase.com",
+      "pricingUrl": "https://www.almabase.com",
+      "rate": null
+    },
+    {
+      "slug": "beehiiv-comm",
+      "name": "LaunchPass",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://www.launchpass.com",
+      "pricingUrl": "https://www.launchpass.com",
+      "rate": null
+    },
+    {
+      "slug": "beehiiv-site",
+      "name": "beehiiv",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://www.beehiiv.com",
+      "pricingUrl": "https://www.beehiiv.com",
+      "rate": null
+    },
+    {
+      "slug": "buddyboss",
+      "name": "BuddyBoss",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://www.buddyboss.com",
+      "pricingUrl": "https://www.buddyboss.com",
+      "rate": null
+    },
+    {
+      "slug": "buttondown-comm",
+      "name": "Buttondown",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://buttondown.com",
+      "pricingUrl": "https://buttondown.com",
+      "rate": null
+    },
+    {
+      "slug": "cirklo-alt-supa",
+      "name": "SupaPass",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://www.supapass.com",
+      "pricingUrl": "https://www.supapass.com",
+      "rate": null
+    },
+    {
+      "slug": "commonroom",
+      "name": "Common Room",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://www.commonroom.io",
+      "pricingUrl": "https://www.commonroom.io",
+      "rate": null
+    },
+    {
+      "slug": "communiti-alt-talk",
+      "name": "Gleap Community",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://www.gleap.io",
+      "pricingUrl": "https://www.gleap.io",
+      "rate": null
+    },
+    {
+      "slug": "community-box",
+      "name": "Community Box",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://www.communitybox.co",
+      "pricingUrl": "https://www.communitybox.co",
+      "rate": null
+    },
+    {
+      "slug": "disciple",
+      "name": "Disciple",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://www.disciplemedia.com",
+      "pricingUrl": "https://www.disciplemedia.com",
+      "rate": null
+    },
+    {
+      "slug": "discord-comm",
+      "name": "Discord",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://discord.com",
+      "pricingUrl": "https://discord.com",
+      "rate": null
+    },
+    {
+      "slug": "gainsight-cc",
+      "name": "Gainsight Communities",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://www.gainsight.com/customer-communities/",
+      "pricingUrl": "https://www.gainsight.com/customer-communities/",
+      "rate": null
+    },
+    {
+      "slug": "gather-town",
+      "name": "Gather",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://www.gather.town",
+      "pricingUrl": "https://www.gather.town",
+      "rate": null
+    },
+    {
+      "slug": "graduway",
+      "name": "Graduway",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://www.graduway.com",
+      "pricingUrl": "https://www.graduway.com",
+      "rate": null
+    },
+    {
+      "slug": "guild-co",
+      "name": "Guild",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://guild.co",
+      "pricingUrl": "https://guild.co",
+      "rate": null
+    },
+    {
+      "slug": "higherlogic",
+      "name": "Higher Logic",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://www.higherlogic.com",
+      "pricingUrl": "https://www.higherlogic.com",
+      "rate": null
+    },
+    {
+      "slug": "khoros",
+      "name": "Khoros Communities",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://khoros.com",
+      "pricingUrl": "https://khoros.com",
+      "rate": null
+    },
+    {
+      "slug": "mobilize-io",
+      "name": "Mobilize",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://mobilize.io",
+      "pricingUrl": "https://mobilize.io",
+      "rate": null
+    },
+    {
+      "slug": "nas-io",
+      "name": "Nas.io",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://nas.io",
+      "pricingUrl": "https://nas.io",
+      "rate": null
+    },
+    {
+      "slug": "orbit-alt-unthread",
+      "name": "Unthread",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://unthread.io",
+      "pricingUrl": "https://unthread.io",
+      "rate": null
+    },
+    {
+      "slug": "peepso",
+      "name": "PeepSo",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://www.peepso.com",
+      "pricingUrl": "https://www.peepso.com",
+      "rate": null
+    },
+    {
+      "slug": "peoplegrove",
+      "name": "PeopleGrove",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://www.peoplegrove.com",
+      "pricingUrl": "https://www.peoplegrove.com",
+      "rate": null
+    },
+    {
+      "slug": "plain-comm",
+      "name": "Geneva",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://www.geneva.com",
+      "pricingUrl": "https://www.geneva.com",
+      "rate": null
+    },
+    {
+      "slug": "slack-comm",
+      "name": "Slack",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://slack.com",
+      "pricingUrl": "https://slack.com",
+      "rate": null
+    },
+    {
+      "slug": "social-pinpoint",
+      "name": "Social Pinpoint",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://www.socialpinpoint.com",
+      "pricingUrl": "https://www.socialpinpoint.com",
+      "rate": null
+    },
+    {
+      "slug": "spatial-chat",
+      "name": "SpatialChat",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://www.spatial.chat",
+      "pricingUrl": "https://www.spatial.chat",
+      "rate": null
+    },
+    {
+      "slug": "whop-comm",
+      "name": "Whop",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://whop.com",
+      "pricingUrl": "https://whop.com",
+      "rate": null
+    },
+    {
+      "slug": "wylo",
+      "name": "Wylo",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://www.wyloapp.com",
+      "pricingUrl": "https://www.wyloapp.com",
+      "rate": null
+    },
+    {
+      "slug": "zulip-cloud",
+      "name": "Zulip Cloud",
+      "cat": "community-platforms",
+      "model": "quote",
+      "desc": "Online community hub and member discussion platform.",
+      "url": "https://zulip.com/plans/",
+      "pricingUrl": "https://zulip.com/plans/",
+      "rate": null
+    },
+    {
+      "slug": "ghost-pro",
+      "name": "Ghost(Pro)",
+      "cat": "membership-sites",
+      "model": "commercial",
+      "desc": "Managed Ghost hosting for publications and paid members.",
+      "url": "https://ghost.org/pricing/",
+      "pricingUrl": "https://ghost.org/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter (1k members)",
+        "annualMonthly": 15,
+        "monthlyRate": 18,
+        "note": "Ghost(Pro) Starter $15/mo annual (1k members); Publisher $29/mo; Business $199/mo (10k members, 0% fee)",
+        "sourceUrl": "https://ghost.org/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "memberful",
+      "name": "Memberful",
+      "cat": "membership-sites",
+      "model": "commercial",
+      "desc": "Hosted paid membership paywalls for publishers.",
+      "url": "https://memberful.com",
+      "pricingUrl": "https://memberful.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Standard",
+        "annualMonthly": 49,
+        "monthlyRate": 49,
+        "note": "Publisher membership paywall starting at $49/mo (+ transaction fee per plan)",
+        "sourceUrl": "https://memberful.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "memberstack",
+      "name": "Memberstack",
+      "cat": "membership-sites",
+      "model": "freemium",
+      "desc": "Webflow and custom-site auth plus gated memberships.",
+      "url": "https://www.memberstack.com",
+      "pricingUrl": "https://www.memberstack.com/pricing",
+      "rate": {
+        "unit": "flat_plus_pct",
+        "planName": "Basic",
+        "annualMonthly": 25,
+        "monthlyRate": 29,
+        "note": "Free until launch; Basic $25/mo annual ($29 monthly) + 4% platform fee (lower % on higher tiers)",
+        "sourceUrl": "https://www.memberstack.com/pricing",
+        "verifiedDate": "2026-12-25",
+        "txFeePct": 4,
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "suremembers",
+      "name": "SureMembers",
+      "cat": "membership-sites",
+      "model": "commercial",
+      "desc": "Lightweight WordPress content restriction and access plugin.",
+      "url": "https://suremembers.com",
+      "pricingUrl": "https://suremembers.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Single Site",
+        "annualMonthly": 5.75,
+        "monthlyRate": 8.25,
+        "note": "WordPress membership access plugin at $69/yr or $99/yr",
+        "sourceUrl": "https://suremembers.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "ghost-oss",
+      "name": "Ghost",
+      "cat": "membership-sites",
+      "model": "oss",
+      "desc": "Open-source publishing, newsletter, and membership platform.",
+      "url": "https://ghost.org",
+      "pricingUrl": "https://github.com/TryGhost/Ghost",
+      "rate": null,
+      "oss": {
+        "repo": "TryGhost/Ghost",
+        "license": "MIT",
+        "stars": 56098,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "accessally",
+      "name": "AccessAlly",
+      "cat": "membership-sites",
+      "model": "quote",
+      "desc": "Paid membership gating and subscriber portal tool.",
+      "url": "https://accessally.com",
+      "pricingUrl": "https://accessally.com",
+      "rate": null
+    },
+    {
+      "slug": "armember",
+      "name": "ARMember",
+      "cat": "membership-sites",
+      "model": "quote",
+      "desc": "Paid membership gating and subscriber portal tool.",
+      "url": "https://www.armemberplugin.com",
+      "pricingUrl": "https://www.armemberplugin.com",
+      "rate": null
+    },
+    {
+      "slug": "buttondown-paid",
+      "name": "Paragraph",
+      "cat": "membership-sites",
+      "model": "quote",
+      "desc": "Paid membership gating and subscriber portal tool.",
+      "url": "https://paragraph.xyz",
+      "pricingUrl": "https://paragraph.xyz",
+      "rate": null
+    },
+    {
+      "slug": "creem-mem",
+      "name": "Creem",
+      "cat": "membership-sites",
+      "model": "quote",
+      "desc": "Paid membership gating and subscriber portal tool.",
+      "url": "https://www.creem.io",
+      "pricingUrl": "https://www.creem.io",
+      "rate": null
+    },
+    {
+      "slug": "donorbox-mem",
+      "name": "Donorbox",
+      "cat": "membership-sites",
+      "model": "quote",
+      "desc": "Paid membership gating and subscriber portal tool.",
+      "url": "https://donorbox.org",
+      "pricingUrl": "https://donorbox.org",
+      "rate": null
+    },
+    {
+      "slug": "fourthwall",
+      "name": "Fourthwall",
+      "cat": "membership-sites",
+      "model": "quote",
+      "desc": "Paid membership gating and subscriber portal tool.",
+      "url": "https://fourthwall.com",
+      "pricingUrl": "https://fourthwall.com",
+      "rate": null
+    },
+    {
+      "slug": "givebutter-mem",
+      "name": "Givebutter",
+      "cat": "membership-sites",
+      "model": "quote",
+      "desc": "Paid membership gating and subscriber portal tool.",
+      "url": "https://givebutter.com",
+      "pricingUrl": "https://givebutter.com",
+      "rate": null
+    },
+    {
+      "slug": "glow-fm",
+      "name": "Glow",
+      "cat": "membership-sites",
+      "model": "quote",
+      "desc": "Paid membership gating and subscriber portal tool.",
+      "url": "https://glow.fm",
+      "pricingUrl": "https://glow.fm",
+      "rate": null
+    },
+    {
+      "slug": "gumroad-mem",
+      "name": "Gumroad",
+      "cat": "membership-sites",
+      "model": "quote",
+      "desc": "Paid membership gating and subscriber portal tool.",
+      "url": "https://gumroad.com",
+      "pricingUrl": "https://gumroad.com",
+      "rate": null
+    },
+    {
+      "slug": "leaky-paywall",
+      "name": "Leaky Paywall",
+      "cat": "membership-sites",
+      "model": "quote",
+      "desc": "Paid membership gating and subscriber portal tool.",
+      "url": "https://leakypaywall.com",
+      "pricingUrl": "https://leakypaywall.com",
+      "rate": null
+    },
+    {
+      "slug": "lemonsqueezy-mem",
+      "name": "Lemon Squeezy",
+      "cat": "membership-sites",
+      "model": "quote",
+      "desc": "Paid membership gating and subscriber portal tool.",
+      "url": "https://www.lemonsqueezy.com",
+      "pricingUrl": "https://www.lemonsqueezy.com",
+      "rate": null
+    },
+    {
+      "slug": "membermouse",
+      "name": "MemberMouse",
+      "cat": "membership-sites",
+      "model": "quote",
+      "desc": "Paid membership gating and subscriber portal tool.",
+      "url": "https://membermouse.com",
+      "pricingUrl": "https://membermouse.com",
+      "rate": null
+    },
+    {
+      "slug": "memberspace",
+      "name": "MemberSpace",
+      "cat": "membership-sites",
+      "model": "quote",
+      "desc": "Paid membership gating and subscriber portal tool.",
+      "url": "https://www.memberspace.com",
+      "pricingUrl": "https://www.memberspace.com",
+      "rate": null
+    },
+    {
+      "slug": "paddle-mem",
+      "name": "Paddle Billing",
+      "cat": "membership-sites",
+      "model": "quote",
+      "desc": "Paid membership gating and subscriber portal tool.",
+      "url": "https://www.paddle.com",
+      "pricingUrl": "https://www.paddle.com",
+      "rate": null
+    },
+    {
+      "slug": "paidmembershipspro",
+      "name": "Paid Memberships Pro",
+      "cat": "membership-sites",
+      "model": "quote",
+      "desc": "Paid membership gating and subscriber portal tool.",
+      "url": "https://www.paidmembershipspro.com",
+      "pricingUrl": "https://www.paidmembershipspro.com",
+      "rate": null
+    },
+    {
+      "slug": "patreon",
+      "name": "Patreon",
+      "cat": "membership-sites",
+      "model": "quote",
+      "desc": "Paid membership gating and subscriber portal tool.",
+      "url": "https://www.patreon.com",
+      "pricingUrl": "https://www.patreon.com",
+      "rate": null
+    },
+    {
+      "slug": "piano-io",
+      "name": "Piano",
+      "cat": "membership-sites",
+      "model": "quote",
+      "desc": "Paid membership gating and subscriber portal tool.",
+      "url": "https://piano.io",
+      "pricingUrl": "https://piano.io",
+      "rate": null
+    },
+    {
+      "slug": "poool",
+      "name": "Poool",
+      "cat": "membership-sites",
+      "model": "quote",
+      "desc": "Paid membership gating and subscriber portal tool.",
+      "url": "https://www.poool.tech",
+      "pricingUrl": "https://www.poool.tech",
+      "rate": null
+    },
+    {
+      "slug": "restrictcontentpro",
+      "name": "Restrict Content Pro",
+      "cat": "membership-sites",
+      "model": "quote",
+      "desc": "Paid membership gating and subscriber portal tool.",
+      "url": "https://restrictcontentpro.com",
+      "pricingUrl": "https://restrictcontentpro.com",
+      "rate": null
+    },
+    {
+      "slug": "sellfy-mem",
+      "name": "Sellfy",
+      "cat": "membership-sites",
+      "model": "quote",
+      "desc": "Paid membership gating and subscriber portal tool.",
+      "url": "https://sellfy.com",
+      "pricingUrl": "https://sellfy.com",
+      "rate": null
+    },
+    {
+      "slug": "squarespace-mem",
+      "name": "Squarespace",
+      "cat": "membership-sites",
+      "model": "quote",
+      "desc": "Paid membership gating and subscriber portal tool.",
+      "url": "https://www.squarespace.com",
+      "pricingUrl": "https://www.squarespace.com",
+      "rate": null
+    },
+    {
+      "slug": "stan-store",
+      "name": "Stan Store",
+      "cat": "membership-sites",
+      "model": "quote",
+      "desc": "Paid membership gating and subscriber portal tool.",
+      "url": "https://stan.store",
+      "pricingUrl": "https://stan.store",
+      "rate": null
+    },
+    {
+      "slug": "substack",
+      "name": "Substack",
+      "cat": "membership-sites",
+      "model": "quote",
+      "desc": "Paid membership gating and subscriber portal tool.",
+      "url": "https://substack.com",
+      "pricingUrl": "https://substack.com",
+      "rate": null
+    },
+    {
+      "slug": "supportingcast",
+      "name": "Supporting Cast",
+      "cat": "membership-sites",
+      "model": "quote",
+      "desc": "Paid membership gating and subscriber portal tool.",
+      "url": "https://www.supportingcast.fm",
+      "pricingUrl": "https://www.supportingcast.fm",
+      "rate": null
+    },
+    {
+      "slug": "webflow-mem",
+      "name": "Webflow Memberships",
+      "cat": "membership-sites",
+      "model": "quote",
+      "desc": "Paid membership gating and subscriber portal tool.",
+      "url": "https://webflow.com",
+      "pricingUrl": "https://webflow.com",
+      "rate": null
+    },
+    {
+      "slug": "wishlistmember",
+      "name": "WishList Member",
+      "cat": "membership-sites",
+      "model": "quote",
+      "desc": "Paid membership gating and subscriber portal tool.",
+      "url": "https://wishlistmember.com",
+      "pricingUrl": "https://wishlistmember.com",
+      "rate": null
+    },
+    {
+      "slug": "woo-memberships",
+      "name": "WooCommerce Memberships",
+      "cat": "membership-sites",
+      "model": "quote",
+      "desc": "Paid membership gating and subscriber portal tool.",
+      "url": "https://woocommerce.com/products/woocommerce-memberships/",
+      "pricingUrl": "https://woocommerce.com/products/woocommerce-memberships/",
+      "rate": null
+    },
+    {
+      "slug": "apache-answer-oss",
+      "name": "Apache Answer",
+      "cat": "customer-forums",
+      "model": "oss",
+      "desc": "Open-source Q&A knowledge community by Apache.",
+      "url": "https://answer.apache.org",
+      "pricingUrl": "https://github.com/apache/answer",
+      "rate": null,
+      "oss": {
+        "repo": "apache/answer",
+        "license": "Apache-2.0",
+        "stars": 15731,
+        "pushedAt": "2026-12-23",
+        "archived": false
+      }
+    },
+    {
+      "slug": "discourse-oss",
+      "name": "Discourse",
+      "cat": "customer-forums",
+      "model": "oss",
+      "desc": "Open-source forum and long-form discussion platform.",
+      "url": "https://www.discourse.org",
+      "pricingUrl": "https://github.com/discourse/discourse",
+      "rate": null,
+      "oss": {
+        "repo": "discourse/discourse",
+        "license": "GPL-2.0",
+        "stars": 48222,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "flarum-oss",
+      "name": "Flarum",
+      "cat": "customer-forums",
+      "model": "oss",
+      "desc": "Open-source lightweight PHP forum framework.",
+      "url": "https://flarum.org",
+      "pricingUrl": "https://github.com/flarum/framework",
+      "rate": null,
+      "oss": {
+        "repo": "flarum/framework",
+        "license": "MIT",
+        "stars": 6777,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "fluxbb-oss",
+      "name": "FluxBB",
+      "cat": "customer-forums",
+      "model": "oss",
+      "desc": "Open-source fast lightweight PHP discussion forum.",
+      "url": "https://fluxbb.org",
+      "pricingUrl": "https://github.com/fluxbb/fluxbb",
+      "rate": null,
+      "oss": {
+        "repo": "fluxbb/fluxbb",
+        "license": "GPL-2.0",
+        "stars": 543,
+        "pushedAt": "2023-03-06",
+        "archived": false
+      }
+    },
+    {
+      "slug": "forem-oss",
+      "name": "Forem",
+      "cat": "customer-forums",
+      "model": "oss",
+      "desc": "Open-source community platform powering DEV-style hubs.",
+      "url": "https://forem.com",
+      "pricingUrl": "https://github.com/forem/forem",
+      "rate": null,
+      "oss": {
+        "repo": "forem/forem",
+        "license": "AGPL-3.0",
+        "stars": 22861,
+        "pushedAt": "2026-12-24",
+        "archived": false
+      }
+    },
+    {
+      "slug": "lemmy-oss",
+      "name": "Lemmy",
+      "cat": "customer-forums",
+      "model": "oss",
+      "desc": "Open-source federated link aggregator and forum.",
+      "url": "https://join-lemmy.org",
+      "pricingUrl": "https://github.com/LemmyNet/lemmy",
+      "rate": null,
+      "oss": {
+        "repo": "LemmyNet/lemmy",
+        "license": "AGPL-3.0",
+        "stars": 14725,
+        "pushedAt": "2026-12-21",
+        "archived": false
+      }
+    },
+    {
+      "slug": "misago-oss",
+      "name": "Misago",
+      "cat": "customer-forums",
+      "model": "oss",
+      "desc": "Open-source modern Python and React forum app.",
+      "url": "https://misago-project.org",
+      "pricingUrl": "https://github.com/rafalp/Misago",
+      "rate": null,
+      "oss": {
+        "repo": "rafalp/Misago",
+        "license": "GPL-2.0",
+        "stars": 2779,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "nodebb-oss",
+      "name": "NodeBB",
+      "cat": "customer-forums",
+      "model": "oss",
+      "desc": "Open-source real-time Node.js forum software.",
+      "url": "https://nodebb.org",
+      "pricingUrl": "https://github.com/NodeBB/NodeBB",
+      "rate": null,
+      "oss": {
+        "repo": "NodeBB/NodeBB",
+        "license": "GPL-3.0",
+        "stars": 15267,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "phpbb-oss",
+      "name": "phpBB",
+      "cat": "customer-forums",
+      "model": "oss",
+      "desc": "Open-source classic bulletin board forum package.",
+      "url": "https://www.phpbb.com",
+      "pricingUrl": "https://github.com/phpbb/phpbb",
+      "rate": null,
+      "oss": {
+        "repo": "phpbb/phpbb",
+        "license": "GPL-2.0",
+        "stars": 2117,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "zulip-oss",
+      "name": "Zulip",
+      "cat": "customer-forums",
+      "model": "oss",
+      "desc": "Open-source threaded team and community chat server.",
+      "url": "https://zulip.com",
+      "pricingUrl": "https://github.com/zulip/zulip",
+      "rate": null,
+      "oss": {
+        "repo": "zulip/zulip",
+        "license": "Apache-2.0",
+        "stars": 26553,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "answerbase",
+      "name": "Answerbase",
+      "cat": "customer-forums",
+      "model": "quote",
+      "desc": "Customer support forum and Q&A discussion software.",
+      "url": "https://www.answerbase.com",
+      "pricingUrl": "https://www.answerbase.com",
+      "rate": null
+    },
+    {
+      "slug": "bbpress",
+      "name": "bbPress",
+      "cat": "customer-forums",
+      "model": "quote",
+      "desc": "Customer support forum and Q&A discussion software.",
+      "url": "https://bbpress.org",
+      "pricingUrl": "https://bbpress.org",
+      "rate": null
+    },
+    {
+      "slug": "community-dev",
+      "name": "Vanilla Open Source",
+      "cat": "customer-forums",
+      "model": "quote",
+      "desc": "Customer support forum and Q&A discussion software.",
+      "url": "https://success.vanillaforums.com",
+      "pricingUrl": "https://success.vanillaforums.com",
+      "rate": null
+    },
+    {
+      "slug": "disqus",
+      "name": "Disqus",
+      "cat": "customer-forums",
+      "model": "quote",
+      "desc": "Customer support forum and Q&A discussion software.",
+      "url": "https://disqus.com",
+      "pricingUrl": "https://disqus.com",
+      "rate": null
+    },
+    {
+      "slug": "edstem",
+      "name": "Ed Discussion",
+      "cat": "customer-forums",
+      "model": "quote",
+      "desc": "Customer support forum and Q&A discussion software.",
+      "url": "https://edstem.org",
+      "pricingUrl": "https://edstem.org",
+      "rate": null
+    },
+    {
+      "slug": "fastcomments",
+      "name": "FastComments",
+      "cat": "customer-forums",
+      "model": "quote",
+      "desc": "Customer support forum and Q&A discussion software.",
+      "url": "https://fastcomments.com",
+      "pricingUrl": "https://fastcomments.com",
+      "rate": null
+    },
+    {
+      "slug": "giscus-oss",
+      "name": "Giscus",
+      "cat": "customer-forums",
+      "model": "quote",
+      "desc": "Customer support forum and Q&A discussion software.",
+      "url": "https://giscus.app",
+      "pricingUrl": "https://giscus.app",
+      "rate": null
+    },
+    {
+      "slug": "groups-io",
+      "name": "Groups.io",
+      "cat": "customer-forums",
+      "model": "quote",
+      "desc": "Customer support forum and Q&A discussion software.",
+      "url": "https://groups.io",
+      "pricingUrl": "https://groups.io",
+      "rate": null
+    },
+    {
+      "slug": "hyvor-talk",
+      "name": "Hyvor Talk",
+      "cat": "customer-forums",
+      "model": "quote",
+      "desc": "Customer support forum and Q&A discussion software.",
+      "url": "https://talk.hyvor.com",
+      "pricingUrl": "https://talk.hyvor.com",
+      "rate": null
+    },
+    {
+      "slug": "lobsters-src",
+      "name": "Lobste.rs",
+      "cat": "customer-forums",
+      "model": "quote",
+      "desc": "Customer support forum and Q&A discussion software.",
+      "url": "https://lobste.rs",
+      "pricingUrl": "https://lobste.rs",
+      "rate": null
+    },
+    {
+      "slug": "mybb",
+      "name": "MyBB",
+      "cat": "customer-forums",
+      "model": "quote",
+      "desc": "Customer support forum and Q&A discussion software.",
+      "url": "https://mybb.com",
+      "pricingUrl": "https://mybb.com",
+      "rate": null
+    },
+    {
+      "slug": "openweb",
+      "name": "OpenWeb",
+      "cat": "customer-forums",
+      "model": "quote",
+      "desc": "Customer support forum and Q&A discussion software.",
+      "url": "https://www.openweb.com",
+      "pricingUrl": "https://www.openweb.com",
+      "rate": null
+    },
+    {
+      "slug": "piazza",
+      "name": "Piazza",
+      "cat": "customer-forums",
+      "model": "quote",
+      "desc": "Customer support forum and Q&A discussion software.",
+      "url": "https://piazza.com",
+      "pricingUrl": "https://piazza.com",
+      "rate": null
+    },
+    {
+      "slug": "question2answer",
+      "name": "Question2Answer",
+      "cat": "customer-forums",
+      "model": "quote",
+      "desc": "Customer support forum and Q&A discussion software.",
+      "url": "https://www.question2answer.org",
+      "pricingUrl": "https://www.question2answer.org",
+      "rate": null
+    },
+    {
+      "slug": "remark42",
+      "name": "Remark42",
+      "cat": "customer-forums",
+      "model": "quote",
+      "desc": "Customer support forum and Q&A discussion software.",
+      "url": "https://remark42.com",
+      "pricingUrl": "https://remark42.com",
+      "rate": null
+    },
+    {
+      "slug": "stackoverflow-teams",
+      "name": "Stack Overflow for Teams",
+      "cat": "customer-forums",
+      "model": "quote",
+      "desc": "Customer support forum and Q&A discussion software.",
+      "url": "https://stackoverflow.co/teams/",
+      "pricingUrl": "https://stackoverflow.co/teams/",
+      "rate": null
+    },
+    {
+      "slug": "talkyard",
+      "name": "Talkyard",
+      "cat": "customer-forums",
+      "model": "quote",
+      "desc": "Customer support forum and Q&A discussion software.",
+      "url": "https://www.talkyard.io",
+      "pricingUrl": "https://www.talkyard.io",
+      "rate": null
+    },
+    {
+      "slug": "topicbox",
+      "name": "Topicbox",
+      "cat": "customer-forums",
+      "model": "quote",
+      "desc": "Customer support forum and Q&A discussion software.",
+      "url": "https://www.topicbox.com",
+      "pricingUrl": "https://www.topicbox.com",
+      "rate": null
+    },
+    {
+      "slug": "tribe-forum",
+      "name": "ForumBee",
+      "cat": "customer-forums",
+      "model": "quote",
+      "desc": "Customer support forum and Q&A discussion software.",
+      "url": "https://forumbee.com",
+      "pricingUrl": "https://forumbee.com",
+      "rate": null
+    },
+    {
+      "slug": "twikoo",
+      "name": "Twikoo",
+      "cat": "customer-forums",
+      "model": "quote",
+      "desc": "Customer support forum and Q&A discussion software.",
+      "url": "https://twikoo.js.org",
+      "pricingUrl": "https://twikoo.js.org",
+      "rate": null
+    },
+    {
+      "slug": "utterances",
+      "name": "Utterances",
+      "cat": "customer-forums",
+      "model": "quote",
+      "desc": "Customer support forum and Q&A discussion software.",
+      "url": "https://utteranc.es",
+      "pricingUrl": "https://utteranc.es",
+      "rate": null
+    },
+    {
+      "slug": "vanilla-forums",
+      "name": "Vanilla Forums",
+      "cat": "customer-forums",
+      "model": "quote",
+      "desc": "Customer support forum and Q&A discussion software.",
+      "url": "https://www.vanillaforums.com",
+      "pricingUrl": "https://www.vanillaforums.com",
+      "rate": null
+    },
+    {
+      "slug": "viafoura",
+      "name": "Viafoura",
+      "cat": "customer-forums",
+      "model": "quote",
+      "desc": "Customer support forum and Q&A discussion software.",
+      "url": "https://viafoura.com",
+      "pricingUrl": "https://viafoura.com",
+      "rate": null
+    },
+    {
+      "slug": "waline",
+      "name": "Waline",
+      "cat": "customer-forums",
+      "model": "quote",
+      "desc": "Customer support forum and Q&A discussion software.",
+      "url": "https://waline.js.org",
+      "pricingUrl": "https://waline.js.org",
+      "rate": null
+    },
+    {
+      "slug": "website-toolbox",
+      "name": "Website Toolbox",
+      "cat": "customer-forums",
+      "model": "quote",
+      "desc": "Customer support forum and Q&A discussion software.",
+      "url": "https://www.websitetoolbox.com",
+      "pricingUrl": "https://www.websitetoolbox.com",
+      "rate": null
+    },
+    {
+      "slug": "woltlab",
+      "name": "WoltLab Suite",
+      "cat": "customer-forums",
+      "model": "quote",
+      "desc": "Customer support forum and Q&A discussion software.",
+      "url": "https://www.woltlab.com",
+      "pricingUrl": "https://www.woltlab.com",
+      "rate": null
+    },
+    {
+      "slug": "kajabi",
+      "name": "Kajabi",
+      "cat": "cohort-communities",
+      "model": "commercial",
+      "desc": "All-in-one courses, email, community, and coaching suite.",
+      "url": "https://kajabi.com",
+      "pricingUrl": "https://kajabi.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Basic",
+        "annualMonthly": 143,
+        "monthlyRate": 179,
+        "note": "Basic $143/mo annual ($179 monthly); Growth $199/$249; Pro $399/$499 (0% revenue share)",
+        "sourceUrl": "https://kajabi.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "lifterlms",
+      "name": "LifterLMS",
+      "cat": "cohort-communities",
+      "model": "commercial",
+      "desc": "Modular WordPress LMS and membership bundle.",
+      "url": "https://lifterlms.com",
+      "pricingUrl": "https://lifterlms.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Earth Bundle",
+        "annualMonthly": 16.58,
+        "monthlyRate": 24.92,
+        "note": "WordPress LMS plugin bundles at $199/yr ($16.58/mo), $299/yr, and $799/yr",
+        "sourceUrl": "https://lifterlms.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "podia",
+      "name": "Podia",
+      "cat": "cohort-communities",
+      "model": "commercial",
+      "desc": "Creator storefront for courses, downloads, and communities.",
+      "url": "https://www.podia.com",
+      "pricingUrl": "https://www.podia.com/pricing",
+      "rate": {
+        "unit": "flat_plus_pct",
+        "planName": "Mover",
+        "annualMonthly": 42,
+        "monthlyRate": 52,
+        "note": "Mover $42/mo annual (+5% fee); Shaker $84/mo (0% fee); Earthquaker $150/mo (0% fee)",
+        "sourceUrl": "https://www.podia.com/pricing",
+        "verifiedDate": "2026-12-25",
+        "txFeePct": 5
+      }
+    },
+    {
+      "slug": "skool",
+      "name": "Skool",
+      "cat": "cohort-communities",
+      "model": "commercial",
+      "desc": "Simple community feed, courses, and member leaderboard.",
+      "url": "https://www.skool.com",
+      "pricingUrl": "https://www.skool.com/pricing",
+      "rate": {
+        "unit": "flat_plus_pct",
+        "planName": "Hobby",
+        "annualMonthly": 9,
+        "monthlyRate": 9,
+        "note": "Hobby $9/mo + 10% fee; Pro $99/mo + 2.9% fee (unlimited members & courses, 2 mo free annual)",
+        "sourceUrl": "https://www.skool.com/pricing",
+        "verifiedDate": "2026-12-25",
+        "txFeePct": 10
+      }
+    },
+    {
+      "slug": "teachable",
+      "name": "Teachable",
+      "cat": "cohort-communities",
+      "model": "commercial",
+      "desc": "Online course checkout, coaching, and member spaces.",
+      "url": "https://teachable.com",
+      "pricingUrl": "https://teachable.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 29,
+        "monthlyRate": 39,
+        "note": "Starter $29/mo annual ($39 monthly); Builder $69/$89; Growth $189/mo",
+        "sourceUrl": "https://teachable.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uscreen",
+      "name": "Uscreen",
+      "cat": "cohort-communities",
+      "model": "commercial",
+      "desc": "Subscription video membership and branded OTT apps.",
+      "url": "https://www.uscreen.tv",
+      "pricingUrl": "https://www.uscreen.tv/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 49,
+        "monthlyRate": 49,
+        "note": "Video membership tiers starting at $49/mo; Growth $149/mo; App Pro $449/mo",
+        "sourceUrl": "https://www.uscreen.tv/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "clickfunnels-comm",
+      "name": "ClickFunnels",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://www.clickfunnels.com",
+      "pricingUrl": "https://www.clickfunnels.com",
+      "rate": null
+    },
+    {
+      "slug": "coursecraft",
+      "name": "CoachAccountable",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://www.coachaccountable.com",
+      "pricingUrl": "https://www.coachaccountable.com",
+      "rate": null
+    },
+    {
+      "slug": "disco-co",
+      "name": "Disco",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://www.disco.co",
+      "pricingUrl": "https://www.disco.co",
+      "rate": null
+    },
+    {
+      "slug": "edu-flow",
+      "name": "EducateMe",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://www.educate-me.co",
+      "pricingUrl": "https://www.educate-me.co",
+      "rate": null
+    },
+    {
+      "slug": "freshlearn",
+      "name": "FreshLearn",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://freshlearn.com",
+      "pricingUrl": "https://freshlearn.com",
+      "rate": null
+    },
+    {
+      "slug": "graphy",
+      "name": "Graphy",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://graphy.com",
+      "pricingUrl": "https://graphy.com",
+      "rate": null
+    },
+    {
+      "slug": "heights-platform",
+      "name": "Heights Platform",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://www.heightsplatform.com",
+      "pricingUrl": "https://www.heightsplatform.com",
+      "rate": null
+    },
+    {
+      "slug": "kartra",
+      "name": "Kartra",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://home.kartra.com",
+      "pricingUrl": "https://home.kartra.com",
+      "rate": null
+    },
+    {
+      "slug": "learndash",
+      "name": "LearnDash",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://www.learndash.com",
+      "pricingUrl": "https://www.learndash.com",
+      "rate": null
+    },
+    {
+      "slug": "learnworlds",
+      "name": "LearnWorlds",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://www.learnworlds.com",
+      "pricingUrl": "https://www.learnworlds.com",
+      "rate": null
+    },
+    {
+      "slug": "learnyst",
+      "name": "Learnyst",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://www.learnyst.com",
+      "pricingUrl": "https://www.learnyst.com",
+      "rate": null
+    },
+    {
+      "slug": "maven",
+      "name": "Maven",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://maven.com",
+      "pricingUrl": "https://maven.com",
+      "rate": null
+    },
+    {
+      "slug": "mini-course",
+      "name": "Mini Course Generator",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://minicoursegenerator.com",
+      "pricingUrl": "https://minicoursegenerator.com",
+      "rate": null
+    },
+    {
+      "slug": "new-zenler",
+      "name": "Zenler",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://www.newzenler.com",
+      "pricingUrl": "https://www.newzenler.com",
+      "rate": null
+    },
+    {
+      "slug": "passion-io",
+      "name": "Passion.io",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://passion.io",
+      "pricingUrl": "https://passion.io",
+      "rate": null
+    },
+    {
+      "slug": "pathwright",
+      "name": "Pathwright",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://www.pathwright.com",
+      "pricingUrl": "https://www.pathwright.com",
+      "rate": null
+    },
+    {
+      "slug": "ruzuku",
+      "name": "Ruzuku",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://www.ruzuku.com",
+      "pricingUrl": "https://www.ruzuku.com",
+      "rate": null
+    },
+    {
+      "slug": "samcart",
+      "name": "SamCart",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://www.samcart.com",
+      "pricingUrl": "https://www.samcart.com",
+      "rate": null
+    },
+    {
+      "slug": "sana-labs",
+      "name": "Sana",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://sanalabs.com",
+      "pricingUrl": "https://sanalabs.com",
+      "rate": null
+    },
+    {
+      "slug": "simplero",
+      "name": "Simplero",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://simplero.com",
+      "pricingUrl": "https://simplero.com",
+      "rate": null
+    },
+    {
+      "slug": "systeme-io",
+      "name": "Systeme.io",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://systeme.io",
+      "pricingUrl": "https://systeme.io",
+      "rate": null
+    },
+    {
+      "slug": "tagmango",
+      "name": "TagMango",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://tagmango.com",
+      "pricingUrl": "https://tagmango.com",
+      "rate": null
+    },
+    {
+      "slug": "thrivecart",
+      "name": "ThriveCart",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://thrivecart.com",
+      "pricingUrl": "https://thrivecart.com",
+      "rate": null
+    },
+    {
+      "slug": "tutorlms",
+      "name": "Tutor LMS",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://www.themeum.com/product/tutor-lms/",
+      "pricingUrl": "https://www.themeum.com/product/tutor-lms/",
+      "rate": null
+    },
+    {
+      "slug": "upcoach",
+      "name": "Upcoach",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://upcoach.com",
+      "pricingUrl": "https://upcoach.com",
+      "rate": null
+    },
+    {
+      "slug": "uplimit",
+      "name": "Uplimit",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://www.uplimit.com",
+      "pricingUrl": "https://www.uplimit.com",
+      "rate": null
+    },
+    {
+      "slug": "virtu-alt-cohort",
+      "name": "Virtu",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://www.cohorty.app",
+      "pricingUrl": "https://www.cohorty.app",
+      "rate": null
+    },
+    {
+      "slug": "virtu-alt-teach",
+      "name": "Teachfloor",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://www.teachfloor.com",
+      "pricingUrl": "https://www.teachfloor.com",
+      "rate": null
+    },
+    {
+      "slug": "xperiencify",
+      "name": "Xperiencify",
+      "cat": "cohort-communities",
+      "model": "quote",
+      "desc": "Cohort course and creator community platform.",
+      "url": "https://xperiencify.com",
+      "pricingUrl": "https://xperiencify.com",
+      "rate": null
+    },
+    {
+      "slug": "joinit",
+      "name": "Join It",
+      "cat": "association-mgmt",
+      "model": "commercial",
+      "desc": "Simple membership renewals, cards, and chapter tracking.",
+      "url": "https://www.joinit.com",
+      "pricingUrl": "https://www.joinit.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 26.1,
+        "monthlyRate": 29,
+        "note": "Starter $26.10/mo annual ($313.20/yr, $29 monthly); Total $89/$99; Extra $179/$199",
+        "sourceUrl": "https://www.joinit.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "wildapricot",
+      "name": "WildApricot",
+      "cat": "association-mgmt",
+      "model": "freemium",
+      "desc": "Cloud membership database and event software for clubs.",
+      "url": "https://www.wildapricot.com",
+      "pricingUrl": "https://www.wildapricot.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Personal / Group",
+        "annualMonthly": 56.1,
+        "monthlyRate": 66,
+        "note": "Free trial tier; paid tiers at $56.10-$59.40/mo annual ($66/mo monthly)",
+        "sourceUrl": "https://www.wildapricot.com/pricing",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "civicrm-oss",
+      "name": "CiviCRM",
+      "cat": "association-mgmt",
+      "model": "oss",
+      "desc": "Open-source constituent and nonprofit membership CRM.",
+      "url": "https://civicrm.org",
+      "pricingUrl": "https://github.com/civicrm/civicrm-core",
+      "rate": null,
+      "oss": {
+        "repo": "civicrm/civicrm-core",
+        "license": "AGPL-3.0",
+        "stars": 801,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "assoc-cloud",
+      "name": "AssociationCloud",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://www.associationcloud.com",
+      "pricingUrl": "https://www.associationcloud.com",
+      "rate": null
+    },
+    {
+      "slug": "bloomerang",
+      "name": "Bloomerang",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://bloomerang.co",
+      "pricingUrl": "https://bloomerang.co",
+      "rate": null
+    },
+    {
+      "slug": "clubexpress",
+      "name": "ClubExpress",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://www.clubexpress.com",
+      "pricingUrl": "https://www.clubexpress.com",
+      "rate": null
+    },
+    {
+      "slug": "fonteva",
+      "name": "Fonteva",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://www.fonteva.com",
+      "pricingUrl": "https://www.fonteva.com",
+      "rate": null
+    },
+    {
+      "slug": "glueup",
+      "name": "Glue Up",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://www.glueup.com",
+      "pricingUrl": "https://www.glueup.com",
+      "rate": null
+    },
+    {
+      "slug": "growthzone",
+      "name": "GrowthZone",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://www.growthzone.com",
+      "pricingUrl": "https://www.growthzone.com",
+      "rate": null
+    },
+    {
+      "slug": "gymdesk",
+      "name": "Gymdesk",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://gymdesk.com",
+      "pricingUrl": "https://gymdesk.com",
+      "rate": null
+    },
+    {
+      "slug": "heja",
+      "name": "Heja",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://heja.io",
+      "pricingUrl": "https://heja.io",
+      "rate": null
+    },
+    {
+      "slug": "imis-ems",
+      "name": "iMIS",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://www.advsol.com",
+      "pricingUrl": "https://www.advsol.com",
+      "rate": null
+    },
+    {
+      "slug": "impexium",
+      "name": "Impexium",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://www.impexium.com",
+      "pricingUrl": "https://www.impexium.com",
+      "rate": null
+    },
+    {
+      "slug": "little-green-light",
+      "name": "Little Green Light",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://www.littlegreenlight.com",
+      "pricingUrl": "https://www.littlegreenlight.com",
+      "rate": null
+    },
+    {
+      "slug": "member365",
+      "name": "Member365",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://www.member365.com",
+      "pricingUrl": "https://www.member365.com",
+      "rate": null
+    },
+    {
+      "slug": "memberclicks",
+      "name": "MemberClicks",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://memberclicks.com",
+      "pricingUrl": "https://memberclicks.com",
+      "rate": null
+    },
+    {
+      "slug": "memberleap",
+      "name": "MemberLeap",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://www.memberleap.com",
+      "pricingUrl": "https://www.memberleap.com",
+      "rate": null
+    },
+    {
+      "slug": "membernova",
+      "name": "MemberNova",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://www.membernova.com",
+      "pricingUrl": "https://www.membernova.com",
+      "rate": null
+    },
+    {
+      "slug": "membersolutions",
+      "name": "Member Solutions",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://www.membersolutions.com",
+      "pricingUrl": "https://www.membersolutions.com",
+      "rate": null
+    },
+    {
+      "slug": "memberzone",
+      "name": "MemberZone",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://www.chambermaster.com",
+      "pricingUrl": "https://www.chambermaster.com",
+      "rate": null
+    },
+    {
+      "slug": "mindbody",
+      "name": "Mindbody",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://www.mindbodyonline.com",
+      "pricingUrl": "https://www.mindbodyonline.com",
+      "rate": null
+    },
+    {
+      "slug": "momence",
+      "name": "Momence",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://momence.com",
+      "pricingUrl": "https://momence.com",
+      "rate": null
+    },
+    {
+      "slug": "neon-one",
+      "name": "Neon One",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://neonone.com",
+      "pricingUrl": "https://neonone.com",
+      "rate": null
+    },
+    {
+      "slug": "netforum",
+      "name": "NetForum",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://www.netforumenterprise.com",
+      "pricingUrl": "https://www.netforumenterprise.com",
+      "rate": null
+    },
+    {
+      "slug": "personify",
+      "name": "Personify",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://personifycorp.com",
+      "pricingUrl": "https://personifycorp.com",
+      "rate": null
+    },
+    {
+      "slug": "protech",
+      "name": "Protech",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://www.protechassociates.com",
+      "pricingUrl": "https://www.protechassociates.com",
+      "rate": null
+    },
+    {
+      "slug": "pushpress",
+      "name": "PushPress",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://www.pushpress.com",
+      "pricingUrl": "https://www.pushpress.com",
+      "rate": null
+    },
+    {
+      "slug": "raklet",
+      "name": "Raklet",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://raklet.com",
+      "pricingUrl": "https://raklet.com",
+      "rate": null
+    },
+    {
+      "slug": "rhythm-software",
+      "name": "Rhythm Software",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://www.rhythmsoftware.com",
+      "pricingUrl": "https://www.rhythmsoftware.com",
+      "rate": null
+    },
+    {
+      "slug": "silkstart",
+      "name": "SilkStart",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://www.silkstart.com",
+      "pricingUrl": "https://www.silkstart.com",
+      "rate": null
+    },
+    {
+      "slug": "star-chapter",
+      "name": "StarChapter",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://www.starchapter.com",
+      "pricingUrl": "https://www.starchapter.com",
+      "rate": null
+    },
+    {
+      "slug": "subbly",
+      "name": "Subbly",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://www.subbly.co",
+      "pricingUrl": "https://www.subbly.co",
+      "rate": null
+    },
+    {
+      "slug": "team-snap",
+      "name": "TeamSnap",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://www.teamsnap.com",
+      "pricingUrl": "https://www.teamsnap.com",
+      "rate": null
+    },
+    {
+      "slug": "veryconnect",
+      "name": "VeryConnect",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://www.veryconnect.com",
+      "pricingUrl": "https://www.veryconnect.com",
+      "rate": null
+    },
+    {
+      "slug": "wicket-cdp",
+      "name": "Wicket",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://wicket.io",
+      "pricingUrl": "https://wicket.io",
+      "rate": null
+    },
+    {
+      "slug": "wild-apricot-alt",
+      "name": "ClubRunner",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://www.clubrunner.com",
+      "pricingUrl": "https://www.clubrunner.com",
+      "rate": null
+    },
+    {
+      "slug": "yourmembership",
+      "name": "YourMembership",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://www.yourmembership.com",
+      "pricingUrl": "https://www.yourmembership.com",
+      "rate": null
+    },
+    {
+      "slug": "zeffy",
+      "name": "Zeffy",
+      "cat": "association-mgmt",
+      "model": "quote",
+      "desc": "Association membership, dues, and renewal software.",
+      "url": "https://www.zeffy.com",
+      "pricingUrl": "https://www.zeffy.com",
+      "rate": null
+    }
+  ]
+}

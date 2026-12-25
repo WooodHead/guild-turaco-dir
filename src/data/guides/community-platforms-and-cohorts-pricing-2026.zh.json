@@ -1,0 +1,243 @@
+{
+  "slug": "community-platforms-and-cohorts-pricing-2026",
+  "title": "2026 年社群平台与训练营工具定价采购指南",
+  "subtitle": "基于 2026-12-25 核验的美元官方报价，对比固定档位与按交易抽成模式，列出 11 款工具在月交易额 $0 至 $25,000 下的真实成本测算表。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本文仅作价格、抽成比例及 SPDX 开源协议信息参考，不构成法律意见、非营利免税认定或支付合规认证。除非报价说明中明确注明，测算未计入外部支付通道手续费、税费、服务器托管、邮件发送与额外插件费用。",
+  "sections": [
+    {
+      "heading": "核心结论与收录范围",
+      "paragraphs": [
+        "本指南的全部价格均来自 GuildTuraco 目录（https://guildturaco.windseed.app）于 2026-12-25 核验的公开美元报价。全站共收录 179 款平台，其中 33 款具备结构化价格或开源信息（15 款商业软件、2 款免费增值软件、16 个协议清晰的活跃开源仓库，合计 280,665 stars，0 个归档项目），其余 146 款为按需询价。",
+        "本文选取 11 款代表性产品，覆盖 community-platforms（共 38 款）与 cohort-communities（共 35 款）两个分类。其中 9 款采用 flat_tier 固定订阅制，2 款（Skool 与 Podia Mover）采用 flat_plus_pct 固定月费加交易额抽成模式。"
+      ],
+      "bullets": [
+        "年付折算起步价最低：FluentCommunity（年付折算 $8.25/月，WordPress 插件约 $99-$199/年）与 LifterLMS Earth Bundle（年付折算 $16.58/月，$199/年）。",
+        "托管型抽成制最低门槛：Skool Hobby（$9/月 + 10% GMV）与 Podia Mover（年付 $42/月 + 5% GMV）。",
+        "明确标注 0% 平台抽成或 0% 分成的托管方案：Circle（$89/$199/$419/月）、Podia Shaker 与 Earthquaker（$84/$150/月）、Kajabi（$143/$199/$399/月）。",
+        "本批最高年付档位：Bettermode Growth（年付 $1,500/月，合计 $18,000/年）与 Uscreen App Pro（$449/月）。"
+      ]
+    },
+    {
+      "heading": "2026 年已核验官方报价一览（11 款）",
+      "paragraphs": [
+        "多数托管软件选择年付可显著降低月均支出。下表逐一列出 2026-12-25 核验的起步月费、年付与月付差异、更高档位报价以及计费方式。",
+        "若某款产品在当前核验记录中未注明 0% 平台抽成或具体抽成百分比，表格会如实标注“当前快照未注明抽成比例”，绝不凭空估算。下单前请向厂商确认结账条款与另计的银行卡手续费。"
+      ],
+      "table": {
+        "headers": [
+          "平台",
+          "所属分类",
+          "计费类型",
+          "起步价（年付 / 月付）",
+          "已核验档位与备注"
+        ],
+        "rows": [
+          [
+            "Circle",
+            "community-platforms",
+            "flat_tier（商业）",
+            "年付 $89/月，月付 $99/月",
+            "Professional $89/月；Business $199/月；Scale $419/月（不限成员数，0% 平台抽成）"
+          ],
+          [
+            "Skool",
+            "cohort-communities",
+            "flat_plus_pct（商业）",
+            "年付/月付均为 $9/月 + 10% GMV",
+            "Hobby $9/月 + 10% 抽成；Pro $99/月 + 2.9% 抽成（不限成员与课程，年付相当于免 2 个月）"
+          ],
+          [
+            "Mighty Networks",
+            "community-platforms",
+            "flat_tier（商业）",
+            "年付 $79/月，月付 $99/月",
+            "Starter 年付 $79/月；Momentum 年付 $209/月；Path to Pro 年付 $419/月（当前快照未注明抽成比例）"
+          ],
+          [
+            "Bettermode",
+            "community-platforms",
+            "flat_tier（商业）",
+            "年付 $149/月，月付 $199/月",
+            "Starter 年付 $149/月（$1,788/年）；Growth 年付 $1,500/月（$18,000/年）（当前快照未注明抽成比例）"
+          ],
+          [
+            "Heartbeat",
+            "community-platforms",
+            "flat_tier（商业）",
+            "年付 $40/月，月付 $49/月",
+            "Starter 年付 $40/月（$490/年，月付 $49）；Growth $124/月（$1,490/年，月付 $149）（当前快照未注明抽成比例）"
+          ],
+          [
+            "FluentCommunity",
+            "community-platforms",
+            "flat_tier（商业）",
+            "年付折算 $8.25/月，月付 $10/月",
+            "自建 WordPress 插件按年授权，约 $99-$199/年（另计主机费用；当前快照未注明抽成比例）"
+          ],
+          [
+            "Kajabi",
+            "cohort-communities",
+            "flat_tier（商业）",
+            "年付 $143/月，月付 $179/月",
+            "Basic 年付 $143/月（月付 $179）；Growth $199/$249；Pro $399/$499（0% 收入分成）"
+          ],
+          [
+            "Podia",
+            "cohort-communities",
+            "flat_plus_pct（商业）",
+            "年付 $42/月，月付 $52/月 + 5% GMV",
+            "Mover 年付 $42/月（+5% 抽成）；Shaker $84/月（0% 抽成）；Earthquaker $150/月（0% 抽成）"
+          ],
+          [
+            "Teachable",
+            "cohort-communities",
+            "flat_tier（商业）",
+            "年付 $29/月，月付 $39/月",
+            "Starter 年付 $29/月（月付 $39）；Builder $69/$89；Growth $189/月（当前快照未注明抽成比例）"
+          ],
+          [
+            "Uscreen",
+            "cohort-communities",
+            "flat_tier（商业）",
+            "年付 $49/月，月付 $49/月",
+            "视频会员档位 $49/月起；Growth $149/月；App Pro $449/月（当前快照未注明抽成比例）"
+          ],
+          [
+            "LifterLMS",
+            "cohort-communities",
+            "flat_tier（商业）",
+            "年付折算 $16.58/月，月付 $24.92/月",
+            "Earth Bundle $199/年（$16.58/月），另有 $299/年与 $799/年套装（另计主机费用；当前快照未注明抽成比例）"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "月总成本测算：已确认抽成比例的托管方案（月 GMV $0 至 $25,000）",
+      "paragraphs": [
+        "下表仅纳入 2026-12-25 核验快照中明确标注抽成比例的方案：包括确认 0% 平台抽成/0% 分成的 Circle、Kajabi、Podia Shaker 与 Earthquaker，以及明确收取百分比抽成的 Skool Hobby、Skool Pro 与 Podia Mover。基础订阅费均按年付月均价格计算。",
+        "计算公式：月平台总成本 = 年付折算月订阅费 +（月 GMV × 已核验平台抽成比例）。表格不含外部支付通道收取的刷卡手续费。"
+      ],
+      "table": {
+        "headers": [
+          "方案（月订阅费 + 平台抽成）",
+          "$0 GMV",
+          "$1,000 GMV",
+          "$5,000 GMV",
+          "$10,000 GMV",
+          "$25,000 GMV"
+        ],
+        "rows": [
+          ["Skool Hobby（$9 + 10%）", "$9.00", "$109.00", "$509.00", "$1,009.00", "$2,509.00"],
+          ["Skool Pro（$99 + 2.9%）", "$99.00", "$128.00", "$244.00", "$389.00", "$824.00"],
+          ["Podia Mover（$42 + 5%）", "$42.00", "$92.00", "$292.00", "$542.00", "$1,292.00"],
+          ["Podia Shaker（$84 + 0%）", "$84.00", "$84.00", "$84.00", "$84.00", "$84.00"],
+          ["Podia Earthquaker（$150 + 0%）", "$150.00", "$150.00", "$150.00", "$150.00", "$150.00"],
+          ["Circle Professional（$89 + 0%）", "$89.00", "$89.00", "$89.00", "$89.00", "$89.00"],
+          ["Circle Business（$199 + 0%）", "$199.00", "$199.00", "$199.00", "$199.00", "$199.00"],
+          ["Circle Scale（$419 + 0%）", "$419.00", "$419.00", "$419.00", "$419.00", "$419.00"],
+          ["Kajabi Basic（$143 + 0%）", "$143.00", "$143.00", "$143.00", "$143.00", "$143.00"],
+          ["Kajabi Growth（$199 + 0%）", "$199.00", "$199.00", "$199.00", "$199.00", "$199.00"],
+          ["Kajabi Pro（$399 + 0%）", "$399.00", "$399.00", "$399.00", "$399.00", "$399.00"]
+        ]
+      }
+    },
+    {
+      "heading": "基础订阅费对照：其余固定档位方案（月 GMV $0 至 $25,000）",
+      "paragraphs": [
+        "对于 Mighty Networks、Bettermode、Heartbeat、FluentCommunity、Teachable、Uscreen 与 LifterLMS，2026-12-25 核验记录仅包含 flat_tier 固定月费或年费，未列明具体平台抽成比例。为避免编造未经核验的费率，下表仅列出年付折算的基础订阅费，并以星号标记。",
+        "FluentCommunity 与 LifterLMS 属于自建 WordPress 插件，采购预算还须另计主机托管、数据备份、邮件发送及日常维护工时。若评估 Teachable、Uscreen、Mighty Networks、Heartbeat 或 Bettermode，请在签约前向厂商核实各档位是否收取额外交易费或超额费，再与确认 0% 抽成方案比较总成本。"
+      ],
+      "table": {
+        "headers": [
+          "方案（仅基础订阅费）",
+          "$0 GMV",
+          "$1,000 GMV",
+          "$5,000 GMV",
+          "$10,000 GMV",
+          "$25,000 GMV"
+        ],
+        "rows": [
+          ["FluentCommunity WP 年付（$8.25/月，约 $99/年）", "$8.25*", "$8.25*", "$8.25*", "$8.25*", "$8.25*"],
+          ["LifterLMS Earth Bundle（$16.58/月，$199/年）", "$16.58*", "$16.58*", "$16.58*", "$16.58*", "$16.58*"],
+          ["Teachable Starter（$29/月）", "$29.00*", "$29.00*", "$29.00*", "$29.00*", "$29.00*"],
+          ["Heartbeat Starter（$40/月，$490/年）", "$40.00*", "$40.00*", "$40.00*", "$40.00*", "$40.00*"],
+          ["Uscreen Starter（$49/月）", "$49.00*", "$49.00*", "$49.00*", "$49.00*", "$49.00*"],
+          ["Teachable Builder（$69/月）", "$69.00*", "$69.00*", "$69.00*", "$69.00*", "$69.00*"],
+          ["Mighty Networks Starter（$79/月）", "$79.00*", "$79.00*", "$79.00*", "$79.00*", "$79.00*"],
+          ["Heartbeat Growth（$124/月，$1,490/年）", "$124.00*", "$124.00*", "$124.00*", "$124.00*", "$124.00*"],
+          ["Bettermode Starter（$149/月，$1,788/年）", "$149.00*", "$149.00*", "$149.00*", "$149.00*", "$149.00*"],
+          ["Uscreen Growth（$149/月）", "$149.00*", "$149.00*", "$149.00*", "$149.00*", "$149.00*"],
+          ["Teachable Growth（$189/月）", "$189.00*", "$189.00*", "$189.00*", "$189.00*", "$189.00*"],
+          ["Mighty Networks Momentum（$209/月）", "$209.00*", "$209.00*", "$209.00*", "$209.00*", "$209.00*"],
+          ["Mighty Networks Path to Pro（$419/月）", "$419.00*", "$419.00*", "$419.00*", "$419.00*", "$419.00*"],
+          ["Uscreen App Pro（$449/月）", "$449.00*", "$449.00*", "$449.00*", "$449.00*", "$449.00*"],
+          ["Bettermode Growth（$1,500/月，$18,000/年）", "$1,500.00*", "$1,500.00*", "$1,500.00*", "$1,500.00*", "$1,500.00*"]
+        ]
+      }
+    },
+    {
+      "heading": "按月收入阶段看选型结论",
+      "paragraphs": [
+        "一旦付费业务跨过早期验证期，百分比抽成会快速改变成本排名。在 $0 GMV 阶段，Skool Hobby（$9/月）是现金支出最低的托管选项；但到了 $1,000/月 GMV，Podia Shaker（$84/月）与 Circle Professional（$89/月）已比 Skool Hobby（$109/月）、Skool Pro（$128/月）以及 Podia Mover（$92/月）更省钱。",
+        "在 $10,000/月 GMV 下，Skool Hobby 费用升至 $1,009/月（$12,108/年），比 Circle Professional（$89/月，$1,068/年）多出 $920/月（$11,040/年）。到了 $25,000/月 GMV，Skool Hobby 达 $2,509/月（$30,108/年），Podia Mover 达 $1,292/月（$15,504/年），Skool Pro 达 $824/月（$9,888/年）；同期 Kajabi Basic 仍为 $143/月（$1,716/年），Circle Professional 仍为 $89/月（$1,068/年）。"
+      ],
+      "bullets": [
+        "免费社群或未起量阶段（$0 GMV）：FluentCommunity（约 $99/年，已有 WordPress 站点时）、Skool Hobby（$9/月）、LifterLMS（$199/年）、Heartbeat Starter（年付 $40/月）或 Teachable Starter（年付 $29/月）可把固定开销压到最低。",
+        "早期付费训练营（$1,000-$5,000 GMV/月）：应提前评估迁移成本。月成交 $5,000 时继续使用 Skool Hobby 需支出 $509/月（$6,108/年），改用 Circle Professional（$89/月）每年可省 $5,040。",
+        "稳定放量阶段（$10,000-$25,000 GMV/月）：明确 0% 抽成档位（Circle $89/$199/$419、Podia Shaker $84 / Earthquaker $150、Kajabi $143/$199/$399）能带来可预测的大额年度节省。",
+        "品牌定制或大型社区采购：Bettermode（Starter $149/月至 Growth $1,500/月）、Mighty Networks Path to Pro（$419/月）、Uscreen App Pro（$449/月）与 Circle Scale（$419/月）覆盖高预算商业档位。"
+      ]
+    },
+    {
+      "heading": "签约年付前的采购核对清单",
+      "paragraphs": [
+        "官网标价只反映 12 个月总预算的一部分。在正式签署年付订单前，建议逐项完成以下核对。"
+      ],
+      "bullets": [
+        "书面确认结账费用：将平台抽成与外部支付通道费用、跨境卡手续费及换汇费用分开核算。",
+        "核对年付账单实付金额：留意官网月均展示价与全年实付总额的取整差异（如 Heartbeat Starter 标为年付 $40/月、全年 $490，Growth 标为 $124/月、全年 $1,490）。",
+        "补齐 WordPress 运维预算：评估 FluentCommunity（约 $99-$199/年）与 LifterLMS（$199/$299/$799/年）时，需另计服务器托管、邮件发送、安全更新与人工维护成本。",
+        "测算未来 12 个月扩容费用：确认成员数量、视频流量、独立 App 上架或课程上限是否会在年内触发升档。",
+        "提前验证数据导出能力：付款前确认能否完整导出成员名单、订单记录、帖子内容与课程文件，避免日后迁移受阻。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "哪些托管型社群或训练营平台明确标明了 0% 平台抽成？",
+      "a": "在 GuildTuraco 2026-12-25 核验记录中，Circle（$89/$199/$419/月）、Podia Shaker（$84/月）与 Earthquaker（$150/月）、Kajabi（$143/$199/$399/月）明确注明 0% 平台抽成或 0% 收入分成。外部支付通道手续费另计。"
+    },
+    {
+      "q": "Skool Hobby 月交易额超过多少后会比 Circle Professional 或 Podia Shaker 更贵？",
+      "a": "Skool Hobby（$9/月 + 10% GMV）在月 GMV 达到 $750 时追平 Podia Shaker（$84/月），达到 $800 时追平 Circle Professional（年付 $89/月），达到 $1,340 时追平 Kajabi Basic（年付 $143/月）。"
+    },
+    {
+      "q": "为什么 FluentCommunity、LifterLMS、Heartbeat、Teachable、Uscreen、Mighty Networks 和 Bettermode 在测算表中带有星号？",
+      "a": "它们在 2026-12-25 的核验记录中属于 flat_tier 固定档位，未列出具体抽成比例或 0% 承诺。为避免填入未经证实的费率，表格仅展示年付折算的基础订阅费，请向厂商官方报价页确认实际结账费用。"
+    },
+    {
+      "q": "月成交额达到多少时，Skool Pro 比 Skool Hobby 更划算？",
+      "a": "月 GMV 超过 $1,267.61 后，Skool Pro（$99/月 + 2.9% GMV）的总成本低于 Skool Hobby（$9/月 + 10% GMV）。Skool 官方说明 Pro 档不限成员与课程，年付相当于免 2 个月费用。"
+    },
+    {
+      "q": "WordPress 插件和托管 SaaS 相比如何控制总预算？",
+      "a": "FluentCommunity（约 $99-$199/年，折算 $8.25/月起）与 LifterLMS（Earth Bundle $199/年、另有 $299/年和 $799/年）的软件授权费远低于托管 SaaS，但采购方需要自行承担 WordPress 主机、备份、邮件发送及技术维护开销。"
+    }
+  ],
+  "sources": [
+    { "label": "Circle 官方定价（2026-12-25 核验）", "url": "https://circle.so/pricing" },
+    { "label": "Skool 官方定价（2026-12-25 核验）", "url": "https://www.skool.com/pricing" },
+    { "label": "Mighty Networks 官方定价（2026-12-25 核验）", "url": "https://www.mightynetworks.com/pricing" },
+    { "label": "Bettermode 官方定价（2026-12-25 核验）", "url": "https://bettermode.com/pricing" },
+    { "label": "Heartbeat 官方定价（2026-12-25 核验）", "url": "https://www.heartbeat.chat/pricing" },
+    { "label": "FluentCommunity 官网（2026-12-25 核验）", "url": "https://fluentcommunity.co/" },
+    { "label": "Kajabi 官方定价（2026-12-25 核验）", "url": "https://kajabi.com/pricing" },
+    { "label": "Podia 官方定价（2026-12-25 核验）", "url": "https://www.podia.com/pricing" },
+    { "label": "Teachable 官方定价（2026-12-25 核验）", "url": "https://teachable.com/pricing" },
+    { "label": "Uscreen 官方定价（2026-12-25 核验）", "url": "https://www.uscreen.tv/pricing/" },
+    { "label": "LifterLMS 官方定价（2026-12-25 核验）", "url": "https://lifterlms.com/pricing/" },
+    { "label": "GuildTuraco 目录", "url": "https://guildturaco.windseed.app" }
+  ]
+}

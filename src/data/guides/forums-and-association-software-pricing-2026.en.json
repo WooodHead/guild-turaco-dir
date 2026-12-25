@@ -1,0 +1,331 @@
+{
+  "slug": "forums-and-association-software-pricing-2026",
+  "title": "2026 Customer Forums & Association Software Pricing Guide",
+  "subtitle": "Verified 2026 USD rate cards for WildApricot and Join It alongside 11 active open-source forum, Q&A, chat, and association systems.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational pricing, fee %, & SPDX reference only. NOT legal counsel, license counsel, nonprofit tax-exemption status, or payment compliance certification. Verify live vendor pricing, tax treatment, payment processor fees, and repository LICENSE files before purchasing or deploying.",
+  "sections": [
+    {
+      "heading": "Executive Summary: Scope & Market Snapshot",
+      "paragraphs": [
+        "Verified on 2026-12-25 across GuildTuraco's 179-platform catalog, 33 products have modeled public pricing or verified clean-SPDX open-source listings (15 commercial, 2 freemium, and 16 clean-SPDX active open-source repositories), while 146 platforms rely on quote-based enterprise pricing.",
+        "This guide focuses on three adjacent buyer categories: association-mgmt (38 cataloged platforms), customer-forums (36 platforms), and civic or encrypted community-platforms (38 platforms) where teams weigh turnkey SaaS billing against self-hosted open-source software."
+      ],
+      "bullets": [
+        "Turnkey association SaaS leaders with verified 2026 USD flat-tier pricing: Join It (commercial, Starter $26.10/mo annual / $29/mo monthly) and WildApricot (freemium with free trial tier, Personal / Group $56.10/mo annual / $66/mo monthly).",
+        "Annual billing cuts fixed subscription fees by 10% on Join It Starter ($34.80/yr saved) and 15% on WildApricot Personal / Group at $56.10/mo ($118.80/yr saved) or 10% at $59.40/mo ($79.20/yr saved).",
+        "Open-source licensing gives clubs, nonprofits, and support teams $0 software license fees across 11 highlighted active repositories (all non-archived), shifting budgets toward hosting, email delivery, backups, and engineering maintenance."
+      ]
+    },
+    {
+      "heading": "Verified 2026 Association Management SaaS Rate Cards",
+      "paragraphs": [
+        "Small associations, chambers of commerce, sports clubs, and regional chapters typically start with flat-tier membership software to handle member directories, renewals, digital membership cards, and event registrations without maintaining servers.",
+        "Both Join It and WildApricot publish flat-tier USD rate cards with no GuildTuraco-recorded GMV percentage surcharge from the platform tier itself; buyers should confirm third-party payment processor fees separately with Stripe, PayPal, or their chosen merchant provider."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Model",
+          "Tier / Plan",
+          "Annual Billing ($/mo)",
+          "Monthly Billing ($/mo)",
+          "12-Month Cost (Annual vs Monthly)",
+          "Annual Savings",
+          "Verified Notes"
+        ],
+        "rows": [
+          [
+            "Join It",
+            "commercial (flat_tier)",
+            "Starter",
+            "$26.10",
+            "$29",
+            "$313.20 vs $348.00",
+            "$34.80 (10.0%)",
+            "Simple membership renewals, cards, and chapter tracking"
+          ],
+          [
+            "Join It",
+            "commercial (flat_tier)",
+            "Total",
+            "$89",
+            "$99",
+            "$1,068.00 vs $1,188.00",
+            "$120.00 (10.1%)",
+            "Mid-tier flat subscription rate card verified 2026-12-25"
+          ],
+          [
+            "Join It",
+            "commercial (flat_tier)",
+            "Extra",
+            "$179",
+            "$199",
+            "$2,148.00 vs $2,388.00",
+            "$240.00 (10.1%)",
+            "Upper flat subscription rate card verified 2026-12-25"
+          ],
+          [
+            "WildApricot",
+            "freemium (flat_tier)",
+            "Personal / Group (entry paid)",
+            "$56.10",
+            "$66",
+            "$673.20 vs $792.00",
+            "$118.80 (15.0%)",
+            "Free trial tier; paid tiers at $56.10-$59.40/mo annual ($66/mo monthly)"
+          ],
+          [
+            "WildApricot",
+            "freemium (flat_tier)",
+            "Personal / Group (upper quoted band)",
+            "$59.40",
+            "$66",
+            "$712.80 vs $792.00",
+            "$79.20 (10.0%)",
+            "Upper end of the $56.10-$59.40/mo annual band noted on 2026-12-25"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "When Join It vs. WildApricot Fits Better",
+      "paragraphs": [
+        "Choosing between Join It and WildApricot usually comes down to whether your organization already has a public website and event stack, or wants an all-in-one club database and event system under one roof."
+      ],
+      "bullets": [
+        "Join It Starter ($26.10/mo annual / $29/mo monthly) lowers the entry subscription by $30.00/mo on annual billing ($360.00/yr) compared with WildApricot at $56.10/mo annual, suiting teams focused on renewals, digital cards, and chapter tracking.",
+        "Join It Total ($89/mo annual / $99/mo monthly) and Extra ($179/mo annual / $199/mo monthly) scale predictably in flat tiers when chapter automation or larger operations justify stepping up from Starter.",
+        "WildApricot (free trial tier; $56.10-$59.40/mo annual / $66/mo monthly) suits clubs that want a cloud membership database paired directly with event workflows in one SaaS account, and gives evaluators a free trial tier to validate data imports before committing.",
+        "If an organization handles complex constituent relationships, donor records, or municipal public consultations and has dedicated technical staff, open-source alternatives like civicrm/civicrm-core or decidim/decidim replace per-tier SaaS fees with self-managed operations."
+      ]
+    },
+    {
+      "heading": "Open-Source Forum, Q&A, Chat, and Association Leaders (2026 Snapshot)",
+      "paragraphs": [
+        "All 11 repositories below passed GuildTuraco's active non-archived check with clean SPDX identifiers on 2026-12-25. Every repository listed carries a $0 software license fee under its stated open-source license; teams only pay for infrastructure, transactional email, backups, optional vendor hosting, and ongoing maintenance."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "Product",
+          "Catalog Category",
+          "SPDX License",
+          "GitHub Stars",
+          "Last Pushed",
+          "Primary Use Case"
+        ],
+        "rows": [
+          [
+            "discourse/discourse",
+            "Discourse",
+            "customer-forums",
+            "GPL-2.0",
+            "48,222",
+            "2026-12-25",
+            "Long-form discussion forum and customer support community"
+          ],
+          [
+            "zulip/zulip",
+            "Zulip",
+            "customer-forums",
+            "Apache-2.0",
+            "26,553",
+            "2026-12-25",
+            "Threaded team and community chat server"
+          ],
+          [
+            "forem/forem",
+            "Forem",
+            "customer-forums",
+            "AGPL-3.0",
+            "22,861",
+            "2026-12-24",
+            "DEV-style article, tag, and discussion community hub"
+          ],
+          [
+            "apache/answer",
+            "Apache Answer",
+            "customer-forums",
+            "Apache-2.0",
+            "15,731",
+            "2026-12-23",
+            "Q&A knowledge base and developer support community"
+          ],
+          [
+            "NodeBB/NodeBB",
+            "NodeBB",
+            "customer-forums",
+            "GPL-3.0",
+            "15,267",
+            "2026-12-25",
+            "Real-time Node.js discussion forum software"
+          ],
+          [
+            "element-hq/element-web",
+            "Element",
+            "community-platforms",
+            "AGPL-3.0",
+            "13,725",
+            "2026-12-25",
+            "Matrix web client for encrypted real-time communities"
+          ],
+          [
+            "flarum/framework",
+            "Flarum",
+            "customer-forums",
+            "MIT",
+            "6,777",
+            "2026-12-25",
+            "Lightweight, extensible PHP forum framework"
+          ],
+          [
+            "rafalp/Misago",
+            "Misago",
+            "customer-forums",
+            "GPL-2.0",
+            "2,779",
+            "2026-12-25",
+            "Modern Python and React forum application"
+          ],
+          [
+            "phpbb/phpbb",
+            "phpBB",
+            "customer-forums",
+            "GPL-2.0",
+            "2,117",
+            "2026-12-25",
+            "Classic bulletin board forum package"
+          ],
+          [
+            "decidim/decidim",
+            "Decidim",
+            "community-platforms",
+            "AGPL-3.0",
+            "1,878",
+            "2026-12-25",
+            "Participatory democracy and civic assembly portal"
+          ],
+          [
+            "civicrm/civicrm-core",
+            "CiviCRM",
+            "association-mgmt",
+            "AGPL-3.0",
+            "801",
+            "2026-12-25",
+            "Constituent and nonprofit membership CRM"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Choosing Among Open-Source Stacks by Workflow & License",
+      "paragraphs": [
+        "Software architecture, moderation workflows, and license obligations matter more than raw star counts when running a public forum or member portal for years."
+      ],
+      "bullets": [
+        "Permissive licenses (MIT, Apache-2.0): flarum/framework (MIT), apache/answer (Apache-2.0), and zulip/zulip (Apache-2.0) give commercial SaaS teams the fewest copyleft obligations when embedding, theming, or extending internal codebases.",
+        "GPL-2.0 / GPL-3.0 forums: discourse/discourse (GPL-2.0), NodeBB/NodeBB (GPL-3.0), rafalp/Misago (GPL-2.0), and phpbb/phpbb (GPL-2.0) power classic and real-time forums across Ruby, Node.js, Python/React, and PHP teams.",
+        "AGPL-3.0 network copyleft stacks: forem/forem, element-hq/element-web, decidim/decidim, and civicrm/civicrm-core trigger source-disclosure obligations for modified versions accessed over a network; review modifications with legal counsel before commercial redistribution or hosted SaaS resale.",
+        "Dedicated association & civic workflows: civicrm/civicrm-core targets nonprofit constituent and membership records, while decidim/decidim focuses on participatory assemblies, proposals, and civic consultations."
+      ]
+    },
+    {
+      "heading": "Hidden Total Cost of Ownership (TCO) Checklist",
+      "paragraphs": [
+        "Comparing a $26.10/mo or $56.10/mo SaaS plan against a $0 open-source license misses operational expenses unless you budget every component side by side."
+      ],
+      "bullets": [
+        "Staff engineering & upgrade hours: Self-hosted forum and CRM upgrades, security patches, plugin compatibility checks, and spam moderation tuning require recurring technical time even when license cost is $0.",
+        "Email deliverability & notifications: High-volume forums (discourse/discourse, NodeBB/NodeBB, phpbb/phpbb) and renewal reminders depend on reliable SMTP providers, domain authentication, and bounce handling.",
+        "Payment processing & tax compliance: Neither Join It nor WildApricot flat-tier rates nor self-hosted civicrm/civicrm-core licenses include merchant card processing fees, nonprofit tax-exemption verification, or jurisdiction-specific VAT/sales-tax filings.",
+        "Backups, uptime & migration cost: Factor in automated off-site database backups, SSL certificate renewal, SSO integration, and export tooling so member records remain portable if you later switch vendors.",
+        "Exclude-or-verify chat note: Popular self-hosted chat tools whose GitHub repositories currently report NOASSERTION SPDX metadata (such as RocketChat/Rocket.Chat and mattermost/mattermost) are excluded from GuildTuraco's clean-SPDX open-source tier; consult the 2026 Open-Source Community & Forum SPDX Audit before shortlisting them."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does Join It cost in 2026 on annual vs. monthly billing?",
+      "a": "Join It's verified 2026 USD rate cards list Starter at $26.10/mo annual ($313.20/yr) or $29/mo monthly ($348.00/yr), Total at $89/mo annual ($1,068.00/yr) or $99/mo monthly ($1,188.00/yr), and Extra at $179/mo annual ($2,148.00/yr) or $199/mo monthly ($2,388.00/yr)."
+    },
+    {
+      "q": "Does WildApricot offer a free tier and what are its verified 2026 paid rates?",
+      "a": "WildApricot is classified as freemium with a free trial tier. Verified 2026 paid Personal / Group pricing is $56.10-$59.40/mo on annual billing ($673.20-$712.80/yr) or $66/mo on monthly billing ($792.00/yr)."
+    },
+    {
+      "q": "Which open-source forum and chat tools use permissive MIT or Apache-2.0 licenses?",
+      "a": "Among the 11 highlighted repositories in this guide, flarum/framework uses MIT (6,777 stars), apache/answer uses Apache-2.0 (15,731 stars), and zulip/zulip uses Apache-2.0 (26,553 stars). All three were active and non-archived as of 2026-12-25."
+    },
+    {
+      "q": "Which open-source platform is built specifically for nonprofit membership CRM rather than forums?",
+      "a": "civicrm/civicrm-core (AGPL-3.0, 801 stars, pushed 2026-12-25) is categorized under association-mgmt as a constituent and nonprofit membership CRM. For public participatory assemblies and civic portals, decidim/decidim (AGPL-3.0, 1,878 stars, pushed 2026-12-25) serves civic governance workflows."
+    },
+    {
+      "q": "Does using Join It, WildApricot, or CiviCRM grant nonprofit tax-exempt status or payment compliance?",
+      "a": "No. This guide is informational pricing and SPDX reference only. Software choice does not grant nonprofit tax-exemption status, legal compliance, or payment compliance certification; consult qualified legal, tax, and accounting professionals."
+    },
+    {
+      "q": "Why are 146 of GuildTuraco's 179 platforms listed as quote-based rather than priced?",
+      "a": "Many enterprise association, customer forum, and community platforms publish custom quote pricing based on member volume, seats, SSO, or SLAs rather than standardized public rate cards. GuildTuraco only models publicly verified USD rates and clean-SPDX active open-source repositories (33 modeled total)."
+    }
+  ],
+  "sources": [
+    {
+      "label": "GuildTuraco Catalog & Methodology",
+      "url": "https://guildturaco.windseed.app"
+    },
+    {
+      "label": "Join It Pricing (Verified 2026-12-25)",
+      "url": "https://www.joinit.com/pricing"
+    },
+    {
+      "label": "WildApricot Pricing (Verified 2026-12-25)",
+      "url": "https://www.wildapricot.com/pricing"
+    },
+    {
+      "label": "discourse/discourse on GitHub",
+      "url": "https://github.com/discourse/discourse"
+    },
+    {
+      "label": "zulip/zulip on GitHub",
+      "url": "https://github.com/zulip/zulip"
+    },
+    {
+      "label": "forem/forem on GitHub",
+      "url": "https://github.com/forem/forem"
+    },
+    {
+      "label": "apache/answer on GitHub",
+      "url": "https://github.com/apache/answer"
+    },
+    {
+      "label": "NodeBB/NodeBB on GitHub",
+      "url": "https://github.com/NodeBB/NodeBB"
+    },
+    {
+      "label": "element-hq/element-web on GitHub",
+      "url": "https://github.com/element-hq/element-web"
+    },
+    {
+      "label": "flarum/framework on GitHub",
+      "url": "https://github.com/flarum/framework"
+    },
+    {
+      "label": "rafalp/Misago on GitHub",
+      "url": "https://github.com/rafalp/Misago"
+    },
+    {
+      "label": "phpbb/phpbb on GitHub",
+      "url": "https://github.com/phpbb/phpbb"
+    },
+    {
+      "label": "decidim/decidim on GitHub",
+      "url": "https://github.com/decidim/decidim"
+    },
+    {
+      "label": "civicrm/civicrm-core on GitHub",
+      "url": "https://github.com/civicrm/civicrm-core"
+    }
+  ]
+}

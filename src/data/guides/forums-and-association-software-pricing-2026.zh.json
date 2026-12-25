@@ -1,0 +1,331 @@
+{
+  "slug": "forums-and-association-software-pricing-2026",
+  "title": "2026 客户论坛与协会管理系统定价指南",
+  "subtitle": "汇总 WildApricot 与 Join It 的 2026 美元公开报价，并对比 11 个活跃且许可清楚的开源论坛、问答、聊天与协会系统。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本指南仅提供公开价格、费率百分比与 SPDX 许可信息参考，不构成法律意见、开源许可法律咨询、非营利免税资格认定或支付合规认证。采购或部署前，请直接核对供应商最新报价、税费规则、支付通道手续费及代码仓库中的 LICENSE 原文。",
+  "sections": [
+    {
+      "heading": "核心结论与数据范围",
+      "paragraphs": [
+        "截至 2026-12-25，GuildTuraco 收录共 179 个平台。其中 33 个平台有可建模的公开价格或明确 SPDX 开源信息（15 个商业收费、2 个免费增值、16 个活跃且明确 SPDX 的开源仓库），其余 146 个为按需报价。",
+        "本指南覆盖三个相邻选型方向：协会管理（association-mgmt，共 38 个）、客户论坛（customer-forums，共 36 个）以及社区平台（community-platforms，共 38 个），帮助团队权衡云端订阅费用与自建开源成本。"
+      ],
+      "bullets": [
+        "有公开 2026 美元档位报价的两家协会管理 SaaS：Join It（商业收费，Starter 年付 $26.10/月、月付 $29/月）与 WildApricot（免费增值，含免费试用档，Personal / Group 年付 $56.10/月、月付 $66/月）。",
+        "按年付费可省下固定订阅费：Join It Starter 年付省 $34.80/年（10.0%）；WildApricot Personal / Group 按 $56.10/月计年付省 $118.80/年（15.0%），按 $59.40/月计省 $79.20/年（10.0%）。",
+        "文中 11 个活跃开源仓库（均未归档）软件许可费均为 $0，实际预算需转移到服务器、邮件发送、备份及日常维护人力上。"
+      ]
+    },
+    {
+      "heading": "2026 协会管理 SaaS 核验报价表（USD）",
+      "paragraphs": [
+        "小型协会、商会、体育俱乐部与地方分会通常优先选固定档位订阅制软件，用来管理会员名单、续费、电子会员卡和活动报名，省去服务器运维。",
+        "Join It 与 WildApricot 在 GuildTuraco 核验的 2026 公开报价中均为固定档位（flat_tier），不按套餐另收平台成交抽成；信用卡与第三方支付通道手续费需另行向 Stripe、PayPal 等机构核实。"
+      ],
+      "table": {
+        "headers": [
+          "平台",
+          "收费类型",
+          "套餐档位",
+          "年付折算月价",
+          "月付单价",
+          "12 个月总费用（年付 / 月付）",
+          "年付节省",
+          "核验备注"
+        ],
+        "rows": [
+          [
+            "Join It",
+            "commercial (flat_tier)",
+            "Starter",
+            "$26.10",
+            "$29",
+            "$313.20 / $348.00",
+            "$34.80 (10.0%)",
+            "简明会员续费、会员卡与分会管理"
+          ],
+          [
+            "Join It",
+            "commercial (flat_tier)",
+            "Total",
+            "$89",
+            "$99",
+            "$1,068.00 / $1,188.00",
+            "$120.00 (10.1%)",
+            "中档固定订阅，核验日期 2026-12-25"
+          ],
+          [
+            "Join It",
+            "commercial (flat_tier)",
+            "Extra",
+            "$179",
+            "$199",
+            "$2,148.00 / $2,388.00",
+            "$240.00 (10.1%)",
+            "高档固定订阅，核验日期 2026-12-25"
+          ],
+          [
+            "WildApricot",
+            "freemium (flat_tier)",
+            "Personal / Group（低端）",
+            "$56.10",
+            "$66",
+            "$673.20 / $792.00",
+            "$118.80 (15.0%)",
+            "含免费试用档；年付区间 $56.10-$59.40/月，月付 $66/月"
+          ],
+          [
+            "WildApricot",
+            "freemium (flat_tier)",
+            "Personal / Group（高端）",
+            "$59.40",
+            "$66",
+            "$712.80 / $792.00",
+            "$79.20 (10.0%)",
+            "对应 2026-12-25 记录的年付区间上限"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Join It 与 WildApricot 如何选",
+      "paragraphs": [
+        "两者的主要差别在于：你是只需要轻便的会员与续费工具，还是想把会员库和活动功能放进同一个云端后台。"
+      ],
+      "bullets": [
+        "Join It Starter（年付 $26.10/月、月付 $29/月）比 WildApricot $56.10/月年付价每月低 $30.00（每年低 $360.00），适合已有官网、重点管续费和电子会员卡的团队。",
+        "规模扩大后，Join It 提供 Total（年付 $89/月、月付 $99/月）和 Extra（年付 $179/月、月付 $199/月）两档固定订阅，便于提前做年度预算。",
+        "WildApricot（含免费试用档，付费年付 $56.10-$59.40/月、月付 $66/月）把会员库和活动管理放在同一套云端系统里，适合想先用试用档导入名单再决定付费的俱乐部。",
+        "如果组织需要复杂的关系人记录、捐款管理或公共议事功能，且有自己的技术人员，可以改看开源方案 civicrm/civicrm-core 或 decidim/decidim。"
+      ]
+    },
+    {
+      "heading": "11 个活跃开源论坛、问答、聊天与协会系统（2026 核验）",
+      "paragraphs": [
+        "下列 11 个仓库在 2026-12-25 的核验中均未归档，且拥有明确的 GitHub SPDX 许可标识。它们的软件许可费均为 $0，但团队需要自行承担服务器、邮件投递、备份、可选托管及长期升级费用。"
+      ],
+      "table": {
+        "headers": [
+          "仓库名",
+          "产品名",
+          "目录分类",
+          "SPDX 许可",
+          "GitHub 星标",
+          "最近推送",
+          "主要用途"
+        ],
+        "rows": [
+          [
+            "discourse/discourse",
+            "Discourse",
+            "customer-forums",
+            "GPL-2.0",
+            "48,222",
+            "2026-12-25",
+            "长文讨论论坛与客户支持社区"
+          ],
+          [
+            "zulip/zulip",
+            "Zulip",
+            "customer-forums",
+            "Apache-2.0",
+            "26,553",
+            "2026-12-25",
+            "按话题组织的团队与社区聊天服务"
+          ],
+          [
+            "forem/forem",
+            "Forem",
+            "customer-forums",
+            "AGPL-3.0",
+            "22,861",
+            "2026-12-24",
+            "DEV 风格文章、标签与讨论社区"
+          ],
+          [
+            "apache/answer",
+            "Apache Answer",
+            "customer-forums",
+            "Apache-2.0",
+            "15,731",
+            "2026-12-23",
+            "问答知识库与开发者支持社区"
+          ],
+          [
+            "NodeBB/NodeBB",
+            "NodeBB",
+            "customer-forums",
+            "GPL-3.0",
+            "15,267",
+            "2026-12-25",
+            "基于 Node.js 的实时讨论论坛"
+          ],
+          [
+            "element-hq/element-web",
+            "Element",
+            "community-platforms",
+            "AGPL-3.0",
+            "13,725",
+            "2026-12-25",
+            "加密实时社区使用的 Matrix 网页客户端"
+          ],
+          [
+            "flarum/framework",
+            "Flarum",
+            "customer-forums",
+            "MIT",
+            "6,777",
+            "2026-12-25",
+            "轻量、易扩展的 PHP 论坛框架"
+          ],
+          [
+            "rafalp/Misago",
+            "Misago",
+            "customer-forums",
+            "GPL-2.0",
+            "2,779",
+            "2026-12-25",
+            "现代 Python 与 React 论坛应用"
+          ],
+          [
+            "phpbb/phpbb",
+            "phpBB",
+            "customer-forums",
+            "GPL-2.0",
+            "2,117",
+            "2026-12-25",
+            "经典公告板论坛程序"
+          ],
+          [
+            "decidim/decidim",
+            "Decidim",
+            "community-platforms",
+            "AGPL-3.0",
+            "1,878",
+            "2026-12-25",
+            "公众参与和议事门户系统"
+          ],
+          [
+            "civicrm/civicrm-core",
+            "CiviCRM",
+            "association-mgmt",
+            "AGPL-3.0",
+            "801",
+            "2026-12-25",
+            "非营利组织关系人与会员管理 CRM"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "按业务需求与许可类型选择开源方案",
+      "paragraphs": [
+        "运营多年的论坛或会员门户，技术栈是否顺手、防垃圾与审核好不好用、许可要求清不清楚，往往比星标高低更关键。"
+      ],
+      "bullets": [
+        "宽松许可（MIT、Apache-2.0）：flarum/framework（MIT）、apache/answer（Apache-2.0）与 zulip/zulip（Apache-2.0）对商业修改、界面定制与内部集成限制最少。",
+        "GPL-2.0 / GPL-3.0 论坛：discourse/discourse（GPL-2.0）、NodeBB/NodeBB（GPL-3.0）、rafalp/Misago（GPL-2.0）和 phpbb/phpbb（GPL-2.0）分别适合 Ruby、Node.js、Python/React 与 PHP 团队。",
+        "AGPL-3.0 网络传染性许可：forem/forem、element-hq/element-web、decidim/decidim 和 civicrm/civicrm-core 在修改后对外提供网络服务时，可能触发源码公开义务，商业二次发行或对外托管前请咨询律师。",
+        "协会与公共议事专用：civicrm/civicrm-core 面向非营利组织会员与关系人记录，decidim/decidim 面向提案征集、投票与议事门户。"
+      ]
+    },
+    {
+      "heading": "总拥有成本（TCO）核对清单",
+      "paragraphs": [
+        "只拿 $26.10/月或 $56.10/月的云端价去和“免费开源”对比，容易漏算隐藏开支。建议逐项列清以下费用："
+      ],
+      "bullets": [
+        "技术维护与升级工时：自建论坛或 CRM 的版本升级、安全补丁、插件兼容测试和反垃圾调整都需要持续投入人力。",
+        "邮件发送与送达率：高频讨论论坛（如 discourse/discourse、NodeBB/NodeBB、phpbb/phpbb）及协会续费提醒依赖稳定的 SMTP 服务、域名验证与退信处理。",
+        "支付手续费与税务申报：Join It、WildApricot 的固定档位报价以及 civicrm/civicrm-core 开源代码，均不包含收款手续费、免税资格认定或各国增值税、销售税申报。",
+        "备份、可用性与迁移成本：需提前安排异地自动备份、SSL 证书更新、单点登录集成以及名单导出方式，避免日后更换工具时数据难迁出。",
+        "排除项提醒：RocketChat/Rocket.Chat 与 mattermost/mattermost 在 GitHub 上的 SPDX 字段目前显示为 NOASSERTION，已从 GuildTuraco 的明确许可开源列表排除；选型前可另查《2026 开源社区、论坛与会员系统 SPDX 许可核验报告》。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "2026 年 Join It 的年付与月付价格分别是多少？",
+      "a": "核验到的 2026 美元公开报价为：Starter 年付 $26.10/月（$313.20/年）、月付 $29/月（$348.00/年）；Total 年付 $89/月（$1,068.00/年）、月付 $99/月（$1,188.00/年）；Extra 年付 $179/月（$2,148.00/年）、月付 $199/月（$2,388.00/年）。"
+    },
+    {
+      "q": "WildApricot 有免费试用吗？2026 付费档位怎么收费？",
+      "a": "WildApricot 属于免费增值（freemium），提供免费试用档。核验到的 2026 Personal / Group 付费价为年付 $56.10-$59.40/月（$673.20-$712.80/年）或月付 $66/月（$792.00/年）。"
+    },
+    {
+      "q": "本文列出的开源论坛与聊天工具中，哪些采用 MIT 或 Apache-2.0 许可？",
+      "a": "flarum/framework 采用 MIT（6,777 星标），apache/answer 采用 Apache-2.0（15,731 星标），zulip/zulip 采用 Apache-2.0（26,553 星标）。截至 2026-12-25 三者均为活跃且未归档状态。"
+    },
+    {
+      "q": "哪款开源系统专门面向非营利协会会员管理而不是论坛？",
+      "a": "civicrm/civicrm-core（AGPL-3.0，801 星标，最近推送 2026-12-25）归入 association-mgmt 分类，面向关系人与非营利会员管理。如果是公共议事门户，可看 decidim/decidim（AGPL-3.0，1,878 星标，最近推送 2026-12-25）。"
+    },
+    {
+      "q": "使用 Join It、WildApricot 或 CiviCRM 是否代表拥有免税资格或支付合规认证？",
+      "a": "不代表。本指南仅为公开价格与 SPDX 许可信息参考。软件本身不会赋予非营利免税资格、法律合规结论或支付合规认证，正式决策前请咨询持牌专业人士。"
+    },
+    {
+      "q": "为什么 GuildTuraco 的 179 个平台里有 146 个显示按需报价？",
+      "a": "不少面向中大型组织的协会、论坛和社区平台按会员量、席位、单点登录或服务协议单独报价，不公开统一美元档位。GuildTuraco 仅对已核验的公开美元价与明确 SPDX 的活跃开源仓库做模型化收录（合计 33 个）。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "GuildTuraco 目录与核验说明",
+      "url": "https://guildturaco.windseed.app"
+    },
+    {
+      "label": "Join It 官方报价（核验于 2026-12-25）",
+      "url": "https://www.joinit.com/pricing"
+    },
+    {
+      "label": "WildApricot 官方报价（核验于 2026-12-25）",
+      "url": "https://www.wildapricot.com/pricing"
+    },
+    {
+      "label": "discourse/discourse GitHub 仓库",
+      "url": "https://github.com/discourse/discourse"
+    },
+    {
+      "label": "zulip/zulip GitHub 仓库",
+      "url": "https://github.com/zulip/zulip"
+    },
+    {
+      "label": "forem/forem GitHub 仓库",
+      "url": "https://github.com/forem/forem"
+    },
+    {
+      "label": "apache/answer GitHub 仓库",
+      "url": "https://github.com/apache/answer"
+    },
+    {
+      "label": "NodeBB/NodeBB GitHub 仓库",
+      "url": "https://github.com/NodeBB/NodeBB"
+    },
+    {
+      "label": "element-hq/element-web GitHub 仓库",
+      "url": "https://github.com/element-hq/element-web"
+    },
+    {
+      "label": "flarum/framework GitHub 仓库",
+      "url": "https://github.com/flarum/framework"
+    },
+    {
+      "label": "rafalp/Misago GitHub 仓库",
+      "url": "https://github.com/rafalp/Misago"
+    },
+    {
+      "label": "phpbb/phpbb GitHub 仓库",
+      "url": "https://github.com/phpbb/phpbb"
+    },
+    {
+      "label": "decidim/decidim GitHub 仓库",
+      "url": "https://github.com/decidim/decidim"
+    },
+    {
+      "label": "civicrm/civicrm-core GitHub 仓库",
+      "url": "https://github.com/civicrm/civicrm-core"
+    }
+  ]
+}

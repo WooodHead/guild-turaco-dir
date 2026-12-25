@@ -1,0 +1,284 @@
+{
+  "slug": "open-source-community-and-forum-audit-2026",
+  "title": "2026 Open-Source Community & Forum SPDX Audit",
+  "subtitle": "Complete 2026-12-25 verification of all 16 active clean-SPDX repositories (280,665 combined GitHub stars, 0 archived) and 6 excluded NOASSERTION projects.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational pricing, fee %, & SPDX reference only. NOT legal counsel, license counsel, nonprofit tax-exemption status, or payment compliance certification. A NOASSERTION label reflects GitHub automated SPDX detection only and does not prove software is closed-source; inspect each repository's LICENSE files with qualified legal counsel before deployment or redistribution.",
+  "sections": [
+    {
+      "heading": "Audit Summary & Methodology",
+      "paragraphs": [
+        "On 2026-12-25, GuildTuraco audited 22 candidate open-source community, forum, publishing, chat, and association repositories against two strict catalog admission rules: (1) archived must be false, and (2) GitHub must report an unambiguous clean SPDX license identifier rather than NOASSERTION.",
+        "16 repositories passed both checks and are included in GuildTuraco's open-source catalog tier (part of the 33 modeled platforms inside the 179-platform catalog). Together they total 280,665 GitHub stars with 0 archived repositories. The remaining 6 non-archived repositories returned NOASSERTION and are excluded from the oss tier pending manual legal review."
+      ],
+      "bullets": [
+        "Included clean-SPDX active repositories: 16 (280,665 combined GitHub stars, 0 archived).",
+        "Excluded NOASSERTION repositories (audit mention only): 6 (97,829 combined GitHub stars, all archived=False).",
+        "Permissive licenses (MIT + Apache-2.0): 4 repositories totaling 105,159 stars (37.5% of clean-SPDX stars).",
+        "Copyleft licenses (GPL-2.0 + GPL-3.0 + AGPL-3.0): 12 repositories totaling 175,506 stars (62.5% of clean-SPDX stars)."
+      ]
+    },
+    {
+      "heading": "All 16 Active Clean-SPDX Repositories (280,665 Total Stars)",
+      "paragraphs": [
+        "Every repository below is listed verbatim from GuildTuraco's 2026-12-25 verification snapshot, sorted by GitHub stars descending. Note that fluxbb/fluxbb remains active (archived=False) on GitHub despite a last pushed date of 2023-03-06; buyers should factor maintenance cadence into security and upgrade planning."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "Catalog Slug",
+          "Category",
+          "SPDX License",
+          "GitHub Stars",
+          "Pushed Date",
+          "Status"
+        ],
+        "rows": [
+          ["TryGhost/Ghost", "ghost-oss", "membership-sites", "MIT", "56,098", "2026-12-25", "active"],
+          ["mastodon/mastodon", "mastodon-oss", "community-platforms", "AGPL-3.0", "50,886", "2026-12-25", "active"],
+          ["discourse/discourse", "discourse-oss", "customer-forums", "GPL-2.0", "48,222", "2026-12-25", "active"],
+          ["zulip/zulip", "zulip-oss", "customer-forums", "Apache-2.0", "26,553", "2026-12-25", "active"],
+          ["forem/forem", "forem-oss", "customer-forums", "AGPL-3.0", "22,861", "2026-12-24", "active"],
+          ["apache/answer", "apache-answer-oss", "customer-forums", "Apache-2.0", "15,731", "2026-12-23", "active"],
+          ["NodeBB/NodeBB", "nodebb-oss", "customer-forums", "GPL-3.0", "15,267", "2026-12-25", "active"],
+          ["LemmyNet/lemmy", "lemmy-oss", "customer-forums", "AGPL-3.0", "14,725", "2026-12-21", "active"],
+          ["element-hq/element-web", "element-web-oss", "community-platforms", "AGPL-3.0", "13,725", "2026-12-25", "active"],
+          ["flarum/framework", "flarum-oss", "customer-forums", "MIT", "6,777", "2026-12-25", "active"],
+          ["rafalp/Misago", "misago-oss", "customer-forums", "GPL-2.0", "2,779", "2026-12-25", "active"],
+          ["phpbb/phpbb", "phpbb-oss", "customer-forums", "GPL-2.0", "2,117", "2026-12-25", "active"],
+          ["decidim/decidim", "decidim-oss", "community-platforms", "AGPL-3.0", "1,878", "2026-12-25", "active"],
+          ["friendica/friendica", "friendica-oss", "community-platforms", "AGPL-3.0", "1,702", "2026-12-25", "active"],
+          ["civicrm/civicrm-core", "civicrm-oss", "association-mgmt", "AGPL-3.0", "801", "2026-12-25", "active"],
+          ["fluxbb/fluxbb", "fluxbb-oss", "customer-forums", "GPL-2.0", "543", "2023-03-06", "active"],
+          ["TOTAL (16 active, 0 archived)", "-", "4 categories", "5 SPDX IDs", "280,665", "Verified 2026-12-25", "active"]
+        ]
+      }
+    },
+    {
+      "heading": "Breakdown by SPDX License & GuildTuraco Category",
+      "paragraphs": [
+        "AGPL-3.0 leads both repository count (7 of 16) and combined stars (106,578), driven heavily by federated social servers, civic portals, and nonprofit CRM tools. Permissive options remain available across publishing (MIT), forums (MIT), Q&A (Apache-2.0), and threaded chat (Apache-2.0)."
+      ],
+      "table": {
+        "headers": [
+          "SPDX License",
+          "License Type",
+          "Repo Count",
+          "Combined Stars",
+          "Repositories"
+        ],
+        "rows": [
+          [
+            "AGPL-3.0",
+            "Network copyleft",
+            "7",
+            "106,578",
+            "mastodon/mastodon, forem/forem, LemmyNet/lemmy, element-hq/element-web, decidim/decidim, friendica/friendica, civicrm/civicrm-core"
+          ],
+          [
+            "MIT",
+            "Permissive",
+            "2",
+            "62,875",
+            "TryGhost/Ghost, flarum/framework"
+          ],
+          [
+            "GPL-2.0",
+            "Copyleft",
+            "4",
+            "53,661",
+            "discourse/discourse, rafalp/Misago, phpbb/phpbb, fluxbb/fluxbb"
+          ],
+          [
+            "Apache-2.0",
+            "Permissive",
+            "2",
+            "42,284",
+            "zulip/zulip, apache/answer"
+          ],
+          [
+            "GPL-3.0",
+            "Copyleft",
+            "1",
+            "15,267",
+            "NodeBB/NodeBB"
+          ],
+          [
+            "TOTAL",
+            "All clean SPDX",
+            "16",
+            "280,665",
+            "All 16 active, 0 archived"
+          ]
+        ]
+      },
+      "bullets": [
+        "customer-forums (36 total catalog items): 10 clean-SPDX OSS repos totaling 155,575 stars.",
+        "community-platforms (38 total catalog items): 4 clean-SPDX OSS repos totaling 68,191 stars.",
+        "membership-sites (32 total catalog items): 1 clean-SPDX OSS repo (TryGhost/Ghost) with 56,098 stars.",
+        "association-mgmt (38 total catalog items): 1 clean-SPDX OSS repo (civicrm/civicrm-core) with 801 stars.",
+        "cohort-communities (35 total catalog items): 0 clean-SPDX OSS repos in this audit snapshot."
+      ]
+    },
+    {
+      "heading": "All 6 Excluded NOASSERTION Repositories (Audit Mention Only)",
+      "paragraphs": [
+        "These 6 non-archived repositories were probed on 2026-12-25 and excluded from GuildTuraco's oss tier solely because GitHub returned NOASSERTION as the detected SPDX license identifier. This commonly happens when a repository uses dual licensing, commercial enterprise add-ons alongside an open core, or custom license wording that automated parsers decline to classify."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "GitHub SPDX Result",
+          "GitHub Stars",
+          "Pushed Date",
+          "Archived Flag",
+          "Catalog Status"
+        ],
+        "rows": [
+          ["RocketChat/Rocket.Chat", "NOASSERTION", "46,819", "2026-12-25", "archived=False", "Excluded from oss tier"],
+          ["mattermost/mattermost", "NOASSERTION", "39,942", "2026-12-25", "archived=False", "Excluded from oss tier"],
+          ["humhub/humhub", "NOASSERTION", "6,808", "2026-12-24", "archived=False", "Excluded from oss tier"],
+          ["coralproject/talk", "NOASSERTION", "2,014", "2026-12-18", "archived=False", "Excluded from oss tier"],
+          ["Elgg/Elgg", "NOASSERTION", "1,683", "2026-12-17", "archived=False", "Excluded from oss tier"],
+          ["tendenci/tendenci", "NOASSERTION", "563", "2026-12-24", "archived=False", "Excluded from oss tier"]
+        ]
+      },
+      "bullets": [
+        "Excluded status does NOT mean closed-source or unusable: organizations that want RocketChat/Rocket.Chat, mattermost/mattermost, humhub/humhub, coralproject/talk, Elgg/Elgg, or tendenci/tendenci can inspect license directories, enterprise-folder exceptions, and CLA terms directly with legal counsel.",
+        "Total stars across the 6 excluded repositories: 97,829 (excluded from the 280,665 clean-SPDX total)."
+      ]
+    },
+    {
+      "heading": "Procurement & Maintenance Risk Checks",
+      "paragraphs": [
+        "Passing an SPDX check is only the first gate before adopting self-hosted community software in production."
+      ],
+      "bullets": [
+        "Review repository push cadence: 15 of the 16 included repositories pushed commits between 2026-12-21 and 2026-12-25, whereas fluxbb/fluxbb last pushed on 2023-03-06 despite archived=False. Verify security patch coverage before launching a public site on older codebases.",
+        "Check third-party plugins and themes separately: Permissive core projects like TryGhost/Ghost (MIT) or flarum/framework (MIT) can still rely on paid or copyleft community extensions with distinct licenses.",
+        "Confirm trademark and branding rules: MIT, Apache-2.0, GPL, and AGPL grant code rights under their stated terms, not trademark rights over upstream product names or logos.",
+        "Document compliance boundaries: Verify data-protection obligations, moderation tooling, payment processing rules, and nonprofit tax-exemption status independently of software license selection."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many repositories passed GuildTuraco's 2026 clean-SPDX open-source audit?",
+      "a": "16 active, non-archived repositories passed with clean GitHub SPDX identifiers, totaling 280,665 combined GitHub stars as of 2026-12-25 (0 archived)."
+    },
+    {
+      "q": "Why are RocketChat/Rocket.Chat and mattermost/mattermost excluded from the oss tier?",
+      "a": "Both returned NOASSERTION from GitHub's SPDX license detection on 2026-12-25 (along with humhub/humhub, coralproject/talk, Elgg/Elgg, and tendenci/tendenci). GuildTuraco excludes NOASSERTION repositories from its clean-SPDX oss tier rather than guessing license rights; buyers should inspect each repository's LICENSE files directly with legal counsel."
+    },
+    {
+      "q": "Are any of the 16 clean-SPDX repositories archived?",
+      "a": "No. All 16 have archived=False (0 archived). However, fluxbb/fluxbb last pushed code on 2023-03-06, which buyers should note when evaluating long-term security maintenance."
+    },
+    {
+      "q": "Which clean-SPDX repositories use MIT or Apache-2.0 licenses?",
+      "a": "TryGhost/Ghost (MIT, 56,098 stars) and flarum/framework (MIT, 6,777 stars) use MIT. zulip/zulip (Apache-2.0, 26,553 stars) and apache/answer (Apache-2.0, 15,731 stars) use Apache-2.0. Combined, these 4 permissive repositories total 105,159 stars."
+    },
+    {
+      "q": "Does TryGhost/Ghost appearing in this audit mean Ghost(Pro) hosting is free?",
+      "a": "No. TryGhost/Ghost is the self-hosted MIT open-source repository (56,098 stars). Hosted Ghost(Pro) is a separate commercial service verified on 2026-12-25 starting at Starter (1k members) $15/mo annual ($18/mo monthly), Publisher $29/mo, and Business $199/mo."
+    },
+    {
+      "q": "Is this audit legal advice on AGPL-3.0 or GPL compliance?",
+      "a": "No. This audit is informational pricing and SPDX reference only, NOT legal or license counsel, nonprofit tax-exemption status, or payment compliance certification. Always consult qualified counsel before modifying or redistributing copyleft software."
+    }
+  ],
+  "sources": [
+    {
+      "label": "GuildTuraco Catalog & Audit Methodology",
+      "url": "https://guildturaco.windseed.app"
+    },
+    {
+      "label": "TryGhost/Ghost",
+      "url": "https://github.com/TryGhost/Ghost"
+    },
+    {
+      "label": "mastodon/mastodon",
+      "url": "https://github.com/mastodon/mastodon"
+    },
+    {
+      "label": "discourse/discourse",
+      "url": "https://github.com/discourse/discourse"
+    },
+    {
+      "label": "zulip/zulip",
+      "url": "https://github.com/zulip/zulip"
+    },
+    {
+      "label": "forem/forem",
+      "url": "https://github.com/forem/forem"
+    },
+    {
+      "label": "apache/answer",
+      "url": "https://github.com/apache/answer"
+    },
+    {
+      "label": "NodeBB/NodeBB",
+      "url": "https://github.com/NodeBB/NodeBB"
+    },
+    {
+      "label": "LemmyNet/lemmy",
+      "url": "https://github.com/LemmyNet/lemmy"
+    },
+    {
+      "label": "element-hq/element-web",
+      "url": "https://github.com/element-hq/element-web"
+    },
+    {
+      "label": "flarum/framework",
+      "url": "https://github.com/flarum/framework"
+    },
+    {
+      "label": "rafalp/Misago",
+      "url": "https://github.com/rafalp/Misago"
+    },
+    {
+      "label": "phpbb/phpbb",
+      "url": "https://github.com/phpbb/phpbb"
+    },
+    {
+      "label": "decidim/decidim",
+      "url": "https://github.com/decidim/decidim"
+    },
+    {
+      "label": "friendica/friendica",
+      "url": "https://github.com/friendica/friendica"
+    },
+    {
+      "label": "civicrm/civicrm-core",
+      "url": "https://github.com/civicrm/civicrm-core"
+    },
+    {
+      "label": "fluxbb/fluxbb",
+      "url": "https://github.com/fluxbb/fluxbb"
+    },
+    {
+      "label": "RocketChat/Rocket.Chat (NOASSERTION excluded)",
+      "url": "https://github.com/RocketChat/Rocket.Chat"
+    },
+    {
+      "label": "mattermost/mattermost (NOASSERTION excluded)",
+      "url": "https://github.com/mattermost/mattermost"
+    },
+    {
+      "label": "humhub/humhub (NOASSERTION excluded)",
+      "url": "https://github.com/humhub/humhub"
+    },
+    {
+      "label": "coralproject/talk (NOASSERTION excluded)",
+      "url": "https://github.com/coralproject/talk"
+    },
+    {
+      "label": "Elgg/Elgg (NOASSERTION excluded)",
+      "url": "https://github.com/Elgg/Elgg"
+    },
+    {
+      "label": "tendenci/tendenci (NOASSERTION excluded)",
+      "url": "https://github.com/tendenci/tendenci"
+    }
+  ]
+}

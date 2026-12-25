@@ -1,0 +1,42 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "guild-turaco-dir",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2025-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+  "assets": { "directory": "dist/client", "binding": "ASSETS" },
+  "env": {
+    "dev": {
+      "name": "guild-turaco-dir-dev",
+      "routes": [{ "pattern": "guildturaco-dev.windseed.app/*", "zone_name": "windseed.app" }],
+      "vars": {
+        "SITE_STAGE": "dev",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "c28724836e3ab4c1928fac4d3bafcfbf"
+      },
+      "d1_databases": [{
+        "binding": "DB",
+        "database_name": "guild-turaco-dir-db-dev",
+        "database_id": "48b88d3c-14ce-48fb-9e11-63fa461be6ec"
+      }],
+      "services": [{ "binding": "WINDSEED_AUTH", "service": "windseed-app-dev" }]
+    },
+    "prod": {
+      "name": "guild-turaco-dir",
+      "routes": [{ "pattern": "guildturaco.windseed.app/*", "zone_name": "windseed.app" }],
+      "triggers": { "crons": ["37 20 * * *"] },
+      "vars": {
+        "SITE_STAGE": "prod",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "c28724836e3ab4c1928fac4d3bafcfbf"
+      },
+      "d1_databases": [{
+        "binding": "DB",
+        "database_name": "guild-turaco-dir-db",
+        "database_id": "c6cec01f-f8b4-4c65-8d83-2b135f28e87a"
+      }],
+      "services": [{ "binding": "WINDSEED_AUTH", "service": "windseed-app" }]
+    }
+  }
+}

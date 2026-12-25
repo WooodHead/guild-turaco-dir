@@ -1,0 +1,9 @@
+export const PRODUCT_ID = "guild-turaco-dir";
+export const BRAND_NAME = "GuildTuraco";
+export const PROD_HOST = "guildturaco.windseed.app";
+export const PROD_ORIGIN = "https://guildturaco.windseed.app";
+export const DEV_ORIGIN = "https://guildturaco-dev.windseed.app";
+export const VERIFIED_DATE = "2026-12-25";
+export const WORKBOOK_PRICE_USD = 12;
+export const FEATURED_PRICE_USD = 29;
+export const DEFAULT_INPUTS = { members: 500, paidMembers: 100, gmvMo: 5000, cycle: "annual" as const };
